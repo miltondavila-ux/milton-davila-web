@@ -34,6 +34,7 @@ for origen_html, carpeta in LANDINGS:
     h = re.sub(r'(?<=["\s,])assets/', '/assets/', h)  # href, src, srcset, imagesrcset
     h = h.replace('href="about.html"', 'href="/about.html"').replace('href="privacy.html"', 'href="/privacy.html"').replace('href="terms.html"', 'href="/terms.html"')
     h = h.replace('<link rel="stylesheet" href="/assets/milton-v3.css">', '<link rel="stylesheet" href="/assets/site.min.css">')
+    h = h.replace('\n<link rel="stylesheet" href="/assets/contact-widget.css">', '').replace("/assets/contact-widget-v3.js", "/assets/contact-widget.min.js")
     open(D + "/" + carpeta + "/index.html", "w", encoding="utf-8").write(h)
 for origen, destino in [("publicar/robots.txt", "robots.txt"), ("publicar/sitemap.xml", "sitemap.xml"),
                         ("publicar/llms.txt", "llms.txt"), ("publicar/404.html", "404.html"),

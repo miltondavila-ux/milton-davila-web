@@ -91,6 +91,9 @@ check("ingeniero" not in (src+about_src).lower() and "forward deployed" not in (
 check('assets/menu-v3.js' in src and 'assets/menu-v3.js' in about_src, 'Falta cargar menu-v3.js en la home o en Sobre mí')
 check("https://miltondavila.com/" in open(os.path.join(ROOT, 'assets/menu-v3.js'), encoding="utf-8").read(), 'El QR del menú no apunta a https://miltondavila.com/')
 check(os.path.exists(os.path.join(ROOT, 'assets/screenshots/home-movil.png')), 'Falta la captura móvil del manifest')
+for _f in ('milton-v3.html', 'about-v3.html', 'hub.html', 'programa-de-posicionamiento.html', 'clases-zoom.html'):
+    _s = open(os.path.join(ROOT, _f), encoding="utf-8").read()
+    check('href="/clases-zoom"' in _s and '<nav aria-label="Principal">' in _s and 'assets/menu-v3.js' in _s, 'Falta el menú superior con «Clases» en ' + _f)
 # Eliminado
 check('id="soluciones"' not in src, "Reapareció la sección de servicios (#soluciones)")
 check("Contenido para que lo hagas tú" not in body, "Reapareció la sección de contenido/blog")
