@@ -184,6 +184,7 @@
 .zm-hero h1{font-size:clamp(2.2rem,4.6vw,3.6rem);margin-bottom:18px}
 .zm-when{margin:22px 0 26px;border-left:4px solid #f28c28;padding-left:16px;color:var(--navy);font-size:1.2rem;font-weight:700}
 .zm-when span{display:block;font-size:.95rem;font-weight:400;color:var(--mute)}
+.zm-tz{list-style:none;padding:0;margin:-8px 0 26px;max-width:360px}.zm-tz li{display:flex;justify-content:space-between;gap:16px;padding:8px 0;border-bottom:1px solid var(--line);color:var(--mute)}.zm-tz b{color:var(--navy)}
 .zm-id{color:var(--mute);font-size:.92rem;margin-top:16px}
 .zm-qr{background:var(--soft);border:1px solid var(--line);border-radius:24px;padding:30px;text-align:center;max-width:360px;justify-self:end}
 .zm-qr h2{font-size:1.15rem;font-weight:700;letter-spacing:0;margin-bottom:16px}
@@ -204,6 +205,11 @@
     <h1>Pregunta lo que quieras sobre <em>marketing digital e&nbsp;IA.</em></h1>
     <p class="lead">Una hora para resolver tus dudas sobre marketing digital e inteligencia artificial para negocios, a todo nivel.</p>
     <p class="zm-when">Todos los lunes y miércoles<br>9:30 a 10:30 AM, hora de Miami<span id="proxima" aria-live="polite"></span></p>
+    <ul class="zm-tz" aria-label="Horario de la clase en otros países">
+      <li><b>España (Madrid)</b><span data-tz="Europe/Madrid">15:30 a 16:30</span></li>
+      <li><b>México (CDMX)</b><span data-tz="America/Mexico_City">8:30 a 9:30</span></li>
+      <li><b>Dubái</b><span data-tz="Asia/Dubai">18:30 a 19:30</span></li>
+    </ul>
     <a class="btn" href="https://us02web.zoom.us/j/84042991806" target="_blank" rel="noopener noreferrer">Entrar a la clase <span>→</span></a>
     <p class="zm-id">ID de la reunión: 840 4299 1806</p>
   </div>
@@ -247,9 +253,16 @@
   var now=Date.now(), el=document.getElementById('proxima');
   function miami(t){var o={};f.formatToParts(t).forEach(function(p){o[p.type]=p.value});return {d:o.weekday,m:+o.hour*60+ +o.minute}}
   function clase(t){var x=miami(t);return (x.d==='Mon'||x.d==='Wed')&&x.m>=570&&x.m<630}
-  if(clase(now)){el.textContent='La clase está en vivo ahora mismo.';return}
+  // Horarios por país: se calculan sobre la clase en curso o la próxima, así respetan los cambios de hora
+  function paises(ini){
+    document.querySelectorAll('[data-tz]').forEach(function(s){
+      var h=new Intl.DateTimeFormat('es',{timeZone:s.dataset.tz,hour:'numeric',minute:'2-digit',hourCycle:'h23'});
+      s.textContent=h.format(ini)+' a '+h.format(ini+36e5);
+    });
+  }
+  if(clase(now)){var i=now-(now%6e4)-(miami(now).m-570)*6e4;paises(i);el.textContent='La clase está en vivo ahora mismo.';return}
   for(var t=Math.ceil(now/9e5)*9e5;t<now+8*864e5;t+=9e5){
-    if(clase(t)){el.textContent='Próxima clase en tu hora local: '+new Intl.DateTimeFormat('es',{weekday:'long',day:'numeric',month:'long',hour:'numeric',minute:'2-digit'}).format(t)+'.';return}
+    if(clase(t)){paises(t);el.textContent='Próxima clase en tu hora local: '+new Intl.DateTimeFormat('es',{weekday:'long',day:'numeric',month:'long',hour:'numeric',minute:'2-digit'}).format(t)+'.';return}
   }
 })();
 </script>
