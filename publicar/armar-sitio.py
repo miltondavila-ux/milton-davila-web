@@ -27,7 +27,7 @@ def convertir(src, dst):
 convertir("milton-v3.html", D + "/index.html")
 convertir("about-v3.html", D + "/about.html")
 # Landings en subcarpeta: archivo de origen -> carpeta (rutas absolutas porque viven en una subcarpeta)
-LANDINGS = [("hub.html", "hub"), ("programa-de-posicionamiento.html", "programa-de-posicionamiento")]
+LANDINGS = [("hub.html", "hub"), ("programa-de-posicionamiento.html", "programa-de-posicionamiento"), ("clases-zoom.html", "clases-zoom")]
 for origen_html, carpeta in LANDINGS:
     os.makedirs(D + "/" + carpeta)
     h = open(origen_html, encoding="utf-8").read()

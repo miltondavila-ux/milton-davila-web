@@ -44,4 +44,15 @@
       <image:title>Programa de Posicionamiento de Milton Dávila: aparece en Google, Bing y la IA</image:title>
     </image:image>
   </url>
+  <url>
+    <loc>https://miltondavila.com/clases-zoom</loc>
+    <lastmod>2026-12-02</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="es" href="https://miltondavila.com/clases-zoom"/>
+    <image:image>
+      <image:loc>https://miltondavila.com/assets/og/og-clases-zoom.jpg</image:loc>
+      <image:title>Clases en Zoom de marketing digital e IA con Milton Dávila</image:title>
+    </image:image>
+  </url>
 </urlset>
