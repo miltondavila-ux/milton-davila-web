@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://www.miltondavila.com/sitemap.xml
+Sitemap: https://miltondavila.com/sitemap.xml

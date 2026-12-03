@@ -17,6 +17,7 @@ cp publicar/sitemap.xml sitemap.xml
 cp publicar/llms.txt llms.txt
 cp publicar/404.html 404.html
 cp publicar/_headers _headers
+cp publicar/_redirects _redirects
 cp assets/icons/favicon.ico favicon.ico
 cp assets/manifest-v3.webmanifest manifest.webmanifest
 # El manifest en la raíz necesita rutas de íconos desde la raíz

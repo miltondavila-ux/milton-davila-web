@@ -1,0 +1,3 @@
+# Netlify: www -> dominio principal sin www (301)
+https://www.miltondavila.com/*  https://miltondavila.com/:splat  301!
+http://miltondavila.com/*       https://miltondavila.com/:splat   301!
