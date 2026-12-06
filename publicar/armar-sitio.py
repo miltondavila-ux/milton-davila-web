@@ -53,15 +53,15 @@ sh(f'npx -y terser assets/contact-widget-v3.js --compress --mangle -o "{D}/asset
 for f in ("index.html", "about.html"):
     p = f"{D}/{f}"
     s = open(p, encoding="utf-8").read()
-    s = re.sub(r'<link rel="stylesheet" href="assets/milton-v3.css">\s*<link rel="stylesheet" href="assets/contact-widget.css">\s*<link rel="stylesheet" href="assets/ask-section.css">',
-               '<link rel="stylesheet" href="assets/site.min.css">', s)
+    s = re.sub(r'<link rel="stylesheet" href="assets/milton-v3.css">\s*<link rel="stylesheet" href="assets/contact-widget.css">(\s*<link rel="stylesheet" href="assets/proyectos.css">)?\s*<link rel="stylesheet" href="assets/ask-section.css">',
+               lambda m: '<link rel="stylesheet" href="assets/site.min.css">' + ('\n<link rel="stylesheet" href="assets/proyectos.css">' if m.group(1) else ''), s)
     s = s.replace("assets/contact-widget-v3.js", "assets/contact-widget.min.js")
     open(p, "w", encoding="utf-8").write(s)
 
 # Copiar solo lo que se usa
 refs = set()
 fuentes = [D + "/index.html", D + "/about.html", *[D + "/" + c + "/index.html" for _, c in LANDINGS], D + "/manifest.webmanifest", D + "/assets/site.min.css",
-           D + "/assets/contact-widget.min.js", "assets/agenda-modal.js", "assets/menu-v3.js", "assets/i18n.js"]
+           D + "/assets/contact-widget.min.js", "assets/agenda-modal.js", "assets/menu-v3.js", "assets/i18n.js", "assets/proyectos.js"]
 for p in fuentes:
     t = open(p, encoding="utf-8").read()
     refs |= set(re.findall(r"assets/[A-Za-z0-9_\-./]+\.(?:webp|png|jpg|jpeg|svg|ico|woff2|json|js|css|webmanifest)", t))
