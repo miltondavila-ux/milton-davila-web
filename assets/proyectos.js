@@ -16,7 +16,7 @@
 (function () {
   var PROYECTOS = [
     {
-      id: 'rafael-zuzolo', imagen: 'assets/proyectos/rafael-zuzolo.webp', alt: 'Captura de la portada de rafaelzuzolo.com', titulo: 'Rafael Zuzolo', categoria: 'Bienes raíces · Miami',
+      id: 'rafael-zuzolo', imagen: '/assets/proyectos/rafael-zuzolo.webp', alt: 'Captura de la portada de rafaelzuzolo.com', titulo: 'Rafael Zuzolo', categoria: 'Bienes raíces · Miami',
       resumen: 'Un sitio que le habla a cada tipo de cliente según su situación: comprar, invertir, vender o rentar.',
       detalle: [
         'Rafael es Broker Associate en Miami desde 2012 y su sitio no es un catálogo de propiedades: empieza preguntando «¿cuál es tu situación hoy?» y lleva a cada persona por el camino que le corresponde.',
@@ -26,7 +26,7 @@
       enlace: 'https://www.rafaelzuzolo.com/'
     },
     {
-      id: 'seguros-salud-vida', imagen: 'assets/proyectos/seguros-salud-vida.webp', alt: 'Captura de la portada de segurosdesaludyvida.com', titulo: 'Seguros de Salud y Vida', categoria: 'Seguros · Florida',
+      id: 'seguros-salud-vida', imagen: '/assets/proyectos/seguros-salud-vida.webp', alt: 'Captura de la portada de segurosdesaludyvida.com', titulo: 'Seguros de Salud y Vida', categoria: 'Seguros · Florida',
       resumen: 'Un sitio en español que convierte un tema difícil, los seguros, en pasos simples y en conversaciones por WhatsApp.',
       detalle: [
         'Lorena Álvarez atiende familias hispanas en Florida. El sitio parte de la situación real de la persona (cambio de familia, trabajo por cuenta propia, pérdida de cobertura, dudas migratorias) y no de un listado de productos.',
@@ -36,7 +36,7 @@
       enlace: 'https://www.segurosdesaludyvida.com/'
     },
     {
-      id: 'wheel-deco', imagen: 'assets/proyectos/wheel-deco.webp', alt: 'Captura de la portada de wheeldeco-plus.com', titulo: 'Wheel Deco', categoria: 'Negocio local · Miami',
+      id: 'wheel-deco', imagen: '/assets/proyectos/wheel-deco.webp', alt: 'Captura de la portada de wheeldeco-plus.com', titulo: 'Wheel Deco', categoria: 'Negocio local · Miami',
       resumen: 'De un taller familiar con décadas de historia a un catálogo en línea que atiende preguntas por SMS y WhatsApp.',
       detalle: [
         'Wheel Deco lleva desde 1996 en el sur de la Florida vendiendo accesorios para camionetas con instalación profesional. Su sitio presenta las cuatro colecciones principales, explica el servicio de instalación y deja claro dónde está el local, el horario y cómo llegar.',
@@ -46,7 +46,7 @@
       enlace: 'https://wheeldeco-plus.com/'
     },
     {
-      id: 'propiedades-usa', imagen: 'assets/proyectos/propiedades-usa.webp', alt: 'Captura de la portada de propiedades-usa.com', titulo: 'Dilcia Pankonin · Propiedades USA', categoria: 'Bienes raíces · Sur de la Florida',
+      id: 'propiedades-usa', imagen: '/assets/proyectos/propiedades-usa.webp', alt: 'Captura de la portada de propiedades-usa.com', titulo: 'Dilcia Pankonin · Propiedades USA', categoria: 'Bienes raíces · Sur de la Florida',
       resumen: 'Un portal inmobiliario con búsqueda de propiedades, nuevos desarrollos y contacto directo para compradores e inversionistas.',
       detalle: [
         'El sitio de Dilcia Pankonin, de United Realty Group, reúne condominios, casas, ingresos residenciales, comercial y oportunidades de negocio del sur de la Florida, con búsqueda rápida y avanzada.',
@@ -56,7 +56,7 @@
       enlace: 'https://propiedades-usa.com/'
     },
     {
-      id: 'milton-davila', imagen: 'assets/proyectos/milton-davila.webp', alt: 'Captura de la portada de miltondavila.com', titulo: 'MiltonDavila.com', categoria: 'Marca personal · Sistemas e IA',
+      id: 'milton-davila', imagen: '/assets/proyectos/milton-davila.webp', alt: 'Captura de la portada de miltondavila.com', titulo: 'MiltonDavila.com', categoria: 'Marca personal · Sistemas e IA',
       resumen: 'Mi propio sitio: habla de los problemas del negocio y lleva al visitante a una conversación en un solo paso.',
       detalle: [
         'Está construido con la misma idea que aplico a mis clientes: empezar por el problema que la persona quiere resolver, hablar en palabras simples y ofrecer un siguiente paso claro.',
