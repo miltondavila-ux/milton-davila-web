@@ -144,7 +144,7 @@
       var p = PROYECTOS[i]; if (!p) return;
       last = trigger;
       modal.innerHTML = '<div class="pj-box"><button type="button" class="pj-x" aria-label="Cerrar">&times;</button>' +
-        (p.imagen ? '<img class="pj-mimg' + (p.ajuste === 'contain' ? ' fit' : '') + '" src="' + esc(p.imagen) + '" alt="' + esc(p.alt || p.titulo) + '">' : '') +
+        (p.imagen ? '<div class="pj-mfig"><img class="pj-mimg' + (p.ajuste === 'contain' ? ' fit' : '') + '" src="' + esc(p.imagen) + '" alt="' + esc(p.alt || p.titulo) + '"></div>' : '') +
         '<div class="pj-mbody">' + (p.categoria ? '<p class="kick">' + esc(p.categoria) + '</p>' : '') +
         '<h3 id="pj-mt">' + esc(p.titulo) + '</h3>' +
         (p.detalle || [p.resumen]).map(function (t) { return '<p>' + esc(t) + '</p>'; }).join('') +

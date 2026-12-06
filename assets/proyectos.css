@@ -1,7 +1,7 @@
 /* Sección «Proyectos ejecutados» (ver assets/proyectos.js). Usa los colores del sitio. */
 .pj-card{padding:0;overflow:hidden}
 .pj-img{width:100%;aspect-ratio:16/10;object-fit:cover;object-position:top;background:var(--soft)}
-.pj-img.fit,.pj-mimg.fit{object-fit:contain;object-position:center;padding:18px;background:var(--soft)}
+.pj-img.fit{object-fit:contain;object-position:center;padding:18px;background:var(--soft)}
 .pj-ph{display:flex;align-items:center;justify-content:center;padding:24px;text-align:center;background:linear-gradient(135deg,var(--navy),#0a3a8a)}
 .pj-ph span{color:#fff;font-size:1.5rem;font-weight:300;letter-spacing:-.02em;line-height:1.15}
 .pj-body{display:flex;flex-direction:column;flex:1;padding:26px 28px 28px}
@@ -12,10 +12,12 @@
 .pj-lock{overflow:hidden}
 .pj-modal{position:fixed;inset:0;z-index:150;display:flex;align-items:center;justify-content:center;padding:16px;background:rgba(7,26,73,.62);backdrop-filter:blur(4px)}
 .pj-modal[hidden]{display:none}
-.pj-box{position:relative;width:min(100%,640px);max-height:92vh;overflow:auto;background:#fff;border-radius:24px;border-top:4px solid #ff6a13;box-shadow:0 30px 70px -20px rgba(7,26,73,.5)}
+.pj-box{position:relative;width:min(100%,680px);max-height:92vh;overflow:auto;background:#fff;border-radius:24px;border-top:4px solid #ff6a13;box-shadow:0 30px 70px -20px rgba(7,26,73,.5)}
 .pj-x{position:absolute;top:12px;right:14px;z-index:1;width:40px;height:40px;border:0;border-radius:50%;background:rgba(255,255,255,.92);color:var(--navy);font-size:1.6rem;line-height:1;cursor:pointer;box-shadow:0 2px 8px rgba(0,0,0,.15)}
 .pj-x:hover{background:var(--soft)}
-.pj-mimg{width:100%;aspect-ratio:16/9;object-fit:cover;object-position:top}
+.pj-mfig{background:var(--soft);padding:46px 24px 22px;text-align:center}
+.pj-mimg{display:inline-block;width:auto;max-width:100%;border-radius:12px;border:1px solid var(--line);box-shadow:0 18px 40px -22px rgba(7,26,73,.45)}
+.pj-mimg.fit{border:0;box-shadow:none;border-radius:0}
 .pj-mbody{padding:28px 32px 32px}
 .pj-mbody h3{font-size:1.7rem;font-weight:300;letter-spacing:-.02em;line-height:1.15;color:var(--navy);margin-bottom:14px}
 .pj-mbody p{color:var(--mute);margin-bottom:12px}
@@ -24,4 +26,4 @@
 .pj-talk{border:0;cursor:pointer;font-family:inherit}
 .pj-live{color:var(--blue);font-weight:700;text-decoration:none;font-size:.95rem}.pj-live:hover{text-decoration:underline}
 @media(max-width:900px){.pj-grid{grid-template-columns:1fr}}
-@media(max-width:600px){.pj-mbody{padding:22px 22px 26px}.pj-talk{width:100%;justify-content:center}}
+@media(max-width:600px){.pj-mfig{padding:44px 18px 20px}.pj-mbody{padding:22px 22px 26px}.pj-talk{width:100%;justify-content:center}}
