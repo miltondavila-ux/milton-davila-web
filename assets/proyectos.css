@@ -1,6 +1,9 @@
 /* Sección «Proyectos ejecutados» (ver assets/proyectos.js). Usa los colores del sitio. */
 .pj-card{padding:0;overflow:hidden}
 .pj-img{width:100%;aspect-ratio:16/10;object-fit:cover;object-position:top;background:var(--soft)}
+.pj-img.fit,.pj-mimg.fit{object-fit:contain;object-position:center;padding:18px;background:var(--soft)}
+.pj-ph{display:flex;align-items:center;justify-content:center;padding:24px;text-align:center;background:linear-gradient(135deg,var(--navy),#0a3a8a)}
+.pj-ph span{color:#fff;font-size:1.5rem;font-weight:300;letter-spacing:-.02em;line-height:1.15}
 .pj-body{display:flex;flex-direction:column;flex:1;padding:26px 28px 28px}
 .pj-body p{flex:1}
 .pj-open{align-self:flex-start;margin-top:18px;background:none;border:0;padding:0;font:inherit;font-weight:700;font-size:.95rem;color:var(--blue);cursor:pointer}
