@@ -10,7 +10,8 @@
      resumen    1–2 frases para la tarjeta
      detalle    párrafo(s) del resumen en la ventana (array de textos)
      resultados lista corta de logros (array de textos; opcional)
-     imagen     ruta de la imagen (opcional)
+     imagen     ruta de la imagen (opcional); ajuste: 'contain' para imágenes con transparencia
+     marca      sin imagen: texto del panel de marca que ocupa su lugar (opcional)
      alt        descripción de la imagen
      enlace     URL del proyecto en vivo (opcional)  */
 (function () {
@@ -46,14 +47,13 @@
       enlace: 'https://wheeldeco-plus.com/'
     },
     {
-      id: 'propiedades-usa', imagen: '/assets/proyectos/propiedades-usa.webp', alt: 'Captura de la portada de propiedades-usa.com', titulo: 'Dilcia Pankonin · Propiedades USA', categoria: 'Bienes raíces · Sur de la Florida',
-      resumen: 'Un portal inmobiliario con búsqueda de propiedades, nuevos desarrollos y contacto directo para compradores e inversionistas.',
+      id: 'propiedades-usa', imagen: '/assets/proyectos/propiedades-usa.webp', alt: 'Captura de la portada del sitio de Dilcia Pankonin', titulo: 'Dilcia Pankonin', categoria: 'Bienes raíces · Florida y Honduras',
+      resumen: 'Un sitio corporativo que conecta a quienes compran, venden o invierten en Estados Unidos con quienes quieren volver a su país.',
       detalle: [
-        'El sitio de Dilcia Pankonin, de United Realty Group, reúne condominios, casas, ingresos residenciales, comercial y oportunidades de negocio del sur de la Florida, con búsqueda rápida y avanzada.',
-        'Presenta las razones para comprar en la zona, los desarrollos nuevos más importantes de Miami y una invitación cálida a quienes se mudan, se retiran o quieren invertir.'
+        'Dilcia es agente en Florida desde 2007 y trabaja con RE/MAX Concierge Realty. Su sitio no es un listado de propiedades: pregunta «¿en qué podemos ayudarte?» y lleva a cada persona por su camino: vender en Estados Unidos, regresar a su país, comprar o invertir.',
+        'Diseño moderno con los colores de su marca, español e inglés, preguntas frecuentes de quienes compran desde otro país y un contacto en un paso por WhatsApp, SMS, correo o llamada.'
       ],
-      resultados: ['Búsqueda de propiedades integrada', 'Desarrollos nuevos destacados', 'Contacto directo con la agente'],
-      enlace: 'https://propiedades-usa.com/'
+      resultados: ['Cuatro caminos claros según lo que necesita el cliente', 'Pensado para clientes en Estados Unidos y Centroamérica', 'Contacto en un paso, en español e inglés']
     },
     {
       id: 'milton-davila', imagen: '/assets/proyectos/milton-davila.webp', alt: 'Captura de la portada de miltondavila.com', titulo: 'MiltonDavila.com', categoria: 'Marca personal · Sistemas e IA',
@@ -64,6 +64,44 @@
       ],
       resultados: ['Contacto en un paso: WhatsApp, SMS, llamada o email', 'Pensado para aparecer en Google y en la IA', 'Sin formularios: del interés a la conversación'],
       enlace: 'https://miltondavila.com/'
+    },
+    {
+      id: 'el-hub', imagen: '/assets/proyectos/hub.webp', ajuste: 'contain', alt: 'Panel «Mis aplicaciones» de El HUB, en computadora y celular', titulo: 'El HUB', categoria: 'Plataforma de aplicaciones',
+      resumen: 'Un solo lugar con las aplicaciones que construí para que una empresa se encuentre, publique y atienda mejor.',
+      detalle: [
+        'El HUB reúne en un panel las herramientas que le dan productividad y posicionamiento a una empresa, sin que el dueño tenga que saber de tecnología.',
+        'Desde ahí se crean artículos que ayudan a aparecer en Google y en la IA, se automatizan las redes sociales y se crean agentes de IA que atienden a los clientes las 24 horas.'
+      ],
+      resultados: ['Todas las aplicaciones en un solo acceso', 'Hecho para dueños de negocio, no para técnicos', 'Atención al cliente que no se detiene fuera de horario'],
+      enlace: '/hub'
+    },
+    {
+      id: 'seo-total-articulos', marca: 'SEO Total Artículos', titulo: 'SEO Total Artículos', categoria: 'Aplicación del HUB · Contenido',
+      resumen: 'Crea artículos pensados para que tu negocio aparezca en Google, Bing y las respuestas de la inteligencia artificial.',
+      detalle: [
+        'Es el sistema que produce los artículos de una empresa con un objetivo claro: que tus posibles clientes te encuentren y confíen en ti antes de contratarte.',
+        'Trabaja dentro del HUB y está pensado para el posicionamiento en buscadores y en las búsquedas con IA.'
+      ],
+      resultados: ['Más oportunidades de aparecer en Google y Bing', 'Presencia en las búsquedas con inteligencia artificial', 'Confianza del cliente antes del primer contacto']
+    },
+    {
+      id: 'seo-total-redes', marca: 'SEO Total Redes', titulo: 'SEO Total Redes', categoria: 'Aplicación del HUB · Redes sociales',
+      resumen: 'Automatiza tus redes sociales con el contenido que ya genera interés en buscadores.',
+      detalle: [
+        'Aprovecha el contenido que ya funciona en Google y Bing para publicarlo en tus redes y blogs, y mantener activa y coherente tu presencia digital.',
+        'Es la aplicación del HUB que convierte un artículo en publicaciones, sin que tengas que repetir el trabajo a mano.'
+      ],
+      resultados: ['Redes activas sin trabajo manual repetido', 'Un mismo contenido, aprovechado en varios canales', 'Presencia digital más sólida']
+    },
+    {
+      id: 'blog-ai', imagen: '/assets/proyectos/blog-ai.webp', alt: 'Captura del blog de miltondavila.com', titulo: 'Blog AI', categoria: 'Aplicación del HUB · Blog',
+      resumen: 'El motor del blog de miltondavila.com: artículos ordenados por categorías, listos para Google y para la IA.',
+      detalle: [
+        'Blog AI es la aplicación que da vida al blog de este sitio. Publica artículos con categorías, buscador y página propia para cada tema, escritos para responder lo que los clientes preguntan.',
+        'Hoy sostiene un blog con más de 20 artículos sobre automatización, aplicaciones a la medida, marketing digital y análisis de datos.'
+      ],
+      resultados: ['Artículos organizados por categorías y con buscador', 'Contenido pensado para posicionar en Google y en la IA', 'Funcionando hoy en blog.miltondavila.com'],
+      enlace: 'https://blog.miltondavila.com/'
     }
   ];
 
@@ -76,7 +114,8 @@
 
   function card(p, i) {
     return '<article class="card pj-card">' +
-      (p.imagen ? '<img class="pj-img" decoding="async" loading="lazy" src="' + esc(p.imagen) + '" alt="' + esc(p.alt || p.titulo) + '">' : '') +
+      (p.imagen ? '<img class="pj-img' + (p.ajuste === 'contain' ? ' fit' : '') + '" decoding="async" loading="lazy" src="' + esc(p.imagen) + '" alt="' + esc(p.alt || p.titulo) + '">'
+        : p.marca ? '<div class="pj-img pj-ph" aria-hidden="true"><span>' + esc(p.marca) + '</span></div>' : '') +
       '<div class="pj-body">' +
       (p.categoria ? '<span class="n">' + esc(p.categoria) + '</span>' : '') +
       '<h3>' + esc(p.titulo) + '</h3><p>' + esc(p.resumen) + '</p>' +
@@ -105,7 +144,7 @@
       var p = PROYECTOS[i]; if (!p) return;
       last = trigger;
       modal.innerHTML = '<div class="pj-box"><button type="button" class="pj-x" aria-label="Cerrar">&times;</button>' +
-        (p.imagen ? '<img class="pj-mimg" src="' + esc(p.imagen) + '" alt="' + esc(p.alt || p.titulo) + '">' : '') +
+        (p.imagen ? '<img class="pj-mimg' + (p.ajuste === 'contain' ? ' fit' : '') + '" src="' + esc(p.imagen) + '" alt="' + esc(p.alt || p.titulo) + '">' : '') +
         '<div class="pj-mbody">' + (p.categoria ? '<p class="kick">' + esc(p.categoria) + '</p>' : '') +
         '<h3 id="pj-mt">' + esc(p.titulo) + '</h3>' +
         (p.detalle || [p.resumen]).map(function (t) { return '<p>' + esc(t) + '</p>'; }).join('') +
