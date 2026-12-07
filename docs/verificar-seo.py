@@ -146,6 +146,24 @@ for fname, canon, og in PAGES:
         sch = [(q["name"], q["acceptedAnswer"]["text"]) for q in faq["mainEntity"]]
         check(vis == sch, f"[{n}] las preguntas frecuentes visibles no son idénticas a las del schema")
 
+# Landings: dirección oficial con barra final, medición, entidad única e imagen propia
+for fname, ruta, og in (("hub.html", "hub", "og-hub.jpg"), ("programa-de-posicionamiento.html", "programa-de-posicionamiento", "og-posicionamiento.jpg"), ("clases-zoom.html", "clases-zoom", "og-clases-zoom.jpg")):
+    s = rd(fname)
+    canon = f"{SITE}/{ruta}/"
+    check(f'<link rel="canonical" href="{canon}">' in s, f"[{ruta}] el canonical debe terminar en barra (sin ella el servidor redirige)")
+    check(f"<loc>{canon}</loc>" in rd("publicar/sitemap.xml"), f"[{ruta}] falta en el sitemap")
+    title = re.search(r"<title>(.*?)</title>", s).group(1)
+    desc = re.search(r'<meta name="description" content="(.*?)"', s).group(1)
+    check(30 <= len(title) <= 62 and 110 <= len(desc) <= 160, f"[{ruta}] largo de título o descripción fuera de rango")
+    check("G-GLQKNHSCNW" in s, f"[{ruta}] falta Google Analytics")
+    check(f"{SITE}/assets/og/{og}" in s and os.path.exists(os.path.join(ROOT, "assets/og", og)), f"[{ruta}] imagen OG incorrecta")
+    graf = json.loads(re.search(r'<script type="application/ld\+json">(.*?)</script>', s, re.S).group(1))["@graph"]
+    ids = {x.get("@id") for x in graf}
+    check({f"{SITE}/#web", f"{SITE}/#milton"} <= ids, f"[{ruta}] el schema debe usar la entidad única #web y #milton")
+    vis = [(q.strip(), a.strip()) for q, a in re.findall(r"<summary>(.*?)</summary><p>(.*?)</p>", s, re.S)]
+    sch = [(q["name"], q["acceptedAnswer"]["text"]) for x in graf if x["@type"] == "FAQPage" for q in x["mainEntity"]]
+    check(vis == sch, f"[{ruta}] las preguntas visibles no coinciden con el schema")
+
 # sitemap, robots, llms
 sm = rd("publicar/sitemap.xml")
 for _, canon, og in PAGES:

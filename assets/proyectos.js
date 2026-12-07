@@ -74,10 +74,10 @@
         'Desde ahí se crean artículos que ayudan a aparecer en Google y en la IA, se automatizan las redes sociales y se crean agentes de IA que atienden a los clientes las 24 horas.'
       ],
       resultados: ['Todas las aplicaciones en un solo acceso', 'Hecho para dueños de negocio, no para técnicos', 'Atención al cliente que no se detiene fuera de horario'],
-      enlace: '/hub'
+      enlace: '/hub/'
     },
     {
-      id: 'seo-total-articulos', enlace: '/hub', enlaceTexto: 'Conocer el HUB', enlaceCard: 'Conocer el HUB', imagen: '/assets/proyectos/seo-total-articulos.svg', alt: 'Portada de SEO Total Artículos', titulo: 'SEO Total Artículos', categoria: 'Aplicación del HUB · Contenido',
+      id: 'seo-total-articulos', enlace: '/hub/', enlaceTexto: 'Conocer el HUB', enlaceCard: 'Conocer el HUB', imagen: '/assets/proyectos/seo-total-articulos.svg', alt: 'Portada de SEO Total Artículos', titulo: 'SEO Total Artículos', categoria: 'Aplicación del HUB · Contenido',
       resumen: 'Crea artículos pensados para que tu negocio aparezca en Google, Bing y las respuestas de la inteligencia artificial.',
       detalle: [
         'Es el sistema que produce los artículos de una empresa con un objetivo claro: que tus posibles clientes te encuentren y confíen en ti antes de contratarte.',
@@ -86,7 +86,7 @@
       resultados: ['Más oportunidades de aparecer en Google y Bing', 'Presencia en las búsquedas con inteligencia artificial', 'Confianza del cliente antes del primer contacto']
     },
     {
-      id: 'seo-total-redes', enlace: '/hub', enlaceTexto: 'Conocer el HUB', enlaceCard: 'Conocer el HUB', imagen: '/assets/proyectos/seo-total-redes.svg', alt: 'Portada de SEO Total Redes', titulo: 'SEO Total Redes', categoria: 'Aplicación del HUB · Redes sociales',
+      id: 'seo-total-redes', enlace: '/hub/', enlaceTexto: 'Conocer el HUB', enlaceCard: 'Conocer el HUB', imagen: '/assets/proyectos/seo-total-redes.svg', alt: 'Portada de SEO Total Redes', titulo: 'SEO Total Redes', categoria: 'Aplicación del HUB · Redes sociales',
       resumen: 'Automatiza tus redes sociales con el contenido que ya genera interés en buscadores.',
       detalle: [
         'Aprovecha el contenido que ya funciona en Google y Bing para publicarlo en tus redes y blogs, y mantener activa y coherente tu presencia digital.',
@@ -124,10 +124,14 @@
       '<h3>' + esc(p.titulo) + '</h3><p>' + esc(p.resumen) + '</p>' +
       '<div class="pj-links"><button type="button" class="pj-open" data-pj="' + i + '" aria-haspopup="dialog">Ver proyecto <span aria-hidden="true">→</span></button>' +
       (p.enlace ? '<a class="pj-site" href="' + esc(p.enlace) + '" target="_blank" rel="noopener noreferrer" data-no-qr>' + esc(p.enlaceCard || 'Visitar sitio') + ' <span aria-hidden="true">↗</span></a>' : '') +
-      '</div></div></article>';
+      '</div>' +
+      '<div class="pj-texto" hidden>' + (p.detalle || []).concat(p.resultados || []).map(function (t) { return '<p>' + esc(t) + '</p>'; }).join('') + '</div>' +
+      '</div></article>';
   }
 
   function build() {
+    var estatico = document.querySelector('#proyectos[data-estatico]');   // copia en HTML que deja el armado para buscadores e IA
+    if (estatico) estatico.remove();
     if (!PROYECTOS.length || document.getElementById('proyectos')) return;
     var host = document.querySelector('main') || document.body;
     var sec = document.createElement('section');

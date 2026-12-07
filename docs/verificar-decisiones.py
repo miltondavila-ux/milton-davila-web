@@ -80,7 +80,7 @@ check('href="mailto:miltondavila@gmail.com">info@miltondavila.com<' in src, 'El 
 # Sección «Conoce mi HUB» en las dos páginas
 about_hub = open(os.path.join(ROOT, "about-v3.html"), encoding="utf-8").read()
 # La home envía a la landing /hub (2026-11-18); Sobre mí sigue yendo a lasolucionweb.com
-for nombre, fuente, enlace in (("la home", src, '<a class="btn" href="/hub" target="_blank" rel="noopener">Conocer mi HUB'), ("Sobre mí", about_hub, 'href="https://www.lasolucionweb.com/es/aplicaciones/"')):
+for nombre, fuente, enlace in (("la home", src, '<a class="btn" href="/hub/" target="_blank" rel="noopener">Conocer mi HUB'), ("Sobre mí", about_hub, 'href="https://www.lasolucionweb.com/es/aplicaciones/"')):
     check("Conoce <em>mi HUB.</em>" in fuente and enlace in fuente, f"Falta la sección «Conoce mi HUB» en {nombre}")
 # Barra «¿Qué necesitas resolver?» como caja de pregunta (textarea + ejemplos)
 check('<textarea name="q"' in src and 'class="ask-ej"' in src, 'Falta la caja de pregunta con ejemplos en «¿Qué necesitas resolver?»')
@@ -98,7 +98,7 @@ check("https://miltondavila.com/" in open(os.path.join(ROOT, 'assets/menu-v3.js'
 check(os.path.exists(os.path.join(ROOT, 'assets/screenshots/home-movil.png')), 'Falta la captura móvil del manifest')
 for _f in ('milton-v3.html', 'about-v3.html', 'hub.html', 'programa-de-posicionamiento.html', 'clases-zoom.html'):
     _s = open(os.path.join(ROOT, _f), encoding="utf-8").read()
-    check('href="/clases-zoom"' in _s and '<nav aria-label="Principal">' in _s and 'assets/menu-v3.js' in _s, 'Falta el menú superior con «Clases» en ' + _f)
+    check('href="/clases-zoom/"' in _s and '<nav aria-label="Principal">' in _s and 'assets/menu-v3.js' in _s, 'Falta el menú superior con «Clases» en ' + _f)
 # Eliminado
 check('id="soluciones"' not in src, "Reapareció la sección de servicios (#soluciones)")
 check("Contenido para que lo hagas tú" not in body, "Reapareció la sección de contenido/blog")
