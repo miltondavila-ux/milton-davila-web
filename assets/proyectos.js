@@ -18,7 +18,7 @@
 (function () {
   var PROYECTOS = [
     {
-      id: 'rafael-zuzolo', lema: 'Comprar, invertir, vender o rentar en Miami', fondo: '#0b0b0b', acento: '#c9a84c', imagen: '/assets/proyectos/rafael-zuzolo.webp', alt: 'Captura de la portada de rafaelzuzolo.com', titulo: 'Rafael Zuzolo', categoria: 'Bienes raíces · Miami',
+      id: 'rafael-zuzolo', imagen: '/assets/proyectos/rafael-zuzolo.webp', alt: 'Captura de la portada de rafaelzuzolo.com', titulo: 'Rafael Zuzolo', categoria: 'Bienes raíces · Miami',
       resumen: 'Un sitio que le habla a cada tipo de cliente según su situación: comprar, invertir, vender o rentar.',
       detalle: [
         'Rafael es Broker Associate en Miami desde 2012 y su sitio no es un catálogo de propiedades: empieza preguntando «¿cuál es tu situación hoy?» y lleva a cada persona por el camino que le corresponde.',
@@ -28,7 +28,7 @@
       enlace: 'https://www.rafaelzuzolo.com/'
     },
     {
-      id: 'seguros-salud-vida', lema: 'Seguros de salud y vida, explicados en español', fondo: '#0a4fa3', acento: '#ffffff', imagen: '/assets/proyectos/seguros-salud-vida.webp', alt: 'Captura de la portada de segurosdesaludyvida.com', titulo: 'Seguros de Salud y Vida', categoria: 'Seguros · Florida',
+      id: 'seguros-salud-vida', imagen: '/assets/proyectos/seguros-salud-vida.webp', alt: 'Captura de la portada de segurosdesaludyvida.com', titulo: 'Seguros de Salud y Vida', categoria: 'Seguros · Florida',
       resumen: 'Un sitio en español que convierte un tema difícil, los seguros, en pasos simples y en conversaciones por WhatsApp.',
       detalle: [
         'Lorena Álvarez atiende familias hispanas en Florida. El sitio parte de la situación real de la persona (cambio de familia, trabajo por cuenta propia, pérdida de cobertura, dudas migratorias) y no de un listado de productos.',
@@ -38,7 +38,7 @@
       enlace: 'https://www.segurosdesaludyvida.com/'
     },
     {
-      id: 'wheel-deco', lema: 'Accesorios para camionetas con instalación profesional', fondo: '#16181b', acento: '#ff6a13', imagen: '/assets/proyectos/wheel-deco.webp', alt: 'Captura de la portada de wheeldeco-plus.com', titulo: 'Wheel Deco', categoria: 'Negocio local · Miami',
+      id: 'wheel-deco', imagen: '/assets/proyectos/wheel-deco.webp', alt: 'Captura de la portada de wheeldeco-plus.com', titulo: 'Wheel Deco', categoria: 'Negocio local · Miami',
       resumen: 'De un taller familiar con décadas de historia a un catálogo en línea que atiende preguntas por SMS y WhatsApp.',
       detalle: [
         'Wheel Deco lleva desde 1996 en el sur de la Florida vendiendo accesorios para camionetas con instalación profesional. Su sitio presenta las cuatro colecciones principales, explica el servicio de instalación y deja claro dónde está el local, el horario y cómo llegar.',
@@ -48,7 +48,7 @@
       enlace: 'https://wheeldeco-plus.com/'
     },
     {
-      id: 'propiedades-usa', lema: 'Compra, venta e inversión en bienes raíces', fondo: '#0b1f4a', acento: '#c8102e', imagen: '/assets/proyectos/propiedades-usa.webp', alt: 'Captura de la portada del sitio de Dilcia Pankonin', titulo: 'Dilcia Pankonin', categoria: 'Bienes raíces · Florida y Honduras',
+      id: 'propiedades-usa', imagen: '/assets/proyectos/propiedades-usa.webp', alt: 'Captura de la portada del sitio de Dilcia Pankonin', titulo: 'Dilcia Pankonin', categoria: 'Bienes raíces · Florida y Honduras',
       resumen: 'Un sitio corporativo que conecta a quienes compran, venden o invierten en Estados Unidos con quienes quieren volver a su país.',
       detalle: [
         'Dilcia es agente en Florida desde 2007 y trabaja con RE/MAX Concierge Realty. Su sitio no es un listado de propiedades: pregunta «¿en qué podemos ayudarte?» y lleva a cada persona por su camino: vender en Estados Unidos, regresar a su país, comprar o invertir.',
@@ -57,7 +57,7 @@
       resultados: ['Cuatro caminos claros según lo que necesita el cliente', 'Pensado para clientes en Estados Unidos y Centroamérica', 'Contacto en un paso, en español e inglés']
     },
     {
-      id: 'milton-davila', lema: 'Sistemas, IA y automatización para empresas', fondo: '#071a49', acento: '#ff6a13', imagen: '/assets/proyectos/milton-davila.webp', alt: 'Captura de la portada de miltondavila.com', titulo: 'MiltonDavila.com', categoria: 'Marca personal · Sistemas e IA',
+      id: 'milton-davila', imagen: '/assets/proyectos/milton-davila.webp', alt: 'Captura de la portada de miltondavila.com', titulo: 'MiltonDavila.com', categoria: 'Marca personal · Sistemas e IA',
       resumen: 'Mi propio sitio: habla de los problemas del negocio y lleva al visitante a una conversación en un solo paso.',
       detalle: [
         'Está construido con la misma idea que aplico a mis clientes: empezar por el problema que la persona quiere resolver, hablar en palabras simples y ofrecer un siguiente paso claro.',
@@ -67,7 +67,7 @@
       enlace: 'https://miltondavila.com/'
     },
     {
-      id: 'el-hub', lema: 'Todas tus aplicaciones en un solo lugar', fondo: '#071a49', acento: '#ff6a13', imagen: '/assets/proyectos/hub.webp', ajuste: 'contain', alt: 'Panel «Mis aplicaciones» de El HUB, en computadora y celular', titulo: 'El HUB', categoria: 'Plataforma de aplicaciones',
+      id: 'el-hub', imagen: '/assets/proyectos/hub.webp', alt: 'El HUB: panel «Mis aplicaciones» en computadora y celular', titulo: 'El HUB', categoria: 'Plataforma de aplicaciones',
       resumen: 'Un solo lugar con las aplicaciones que construí para que una empresa se encuentre, publique y atienda mejor.',
       detalle: [
         'El HUB reúne en un panel las herramientas que le dan productividad y posicionamiento a una empresa, sin que el dueño tenga que saber de tecnología.',
