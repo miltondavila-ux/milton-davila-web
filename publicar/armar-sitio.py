@@ -29,14 +29,16 @@ convertir("milton-v3.html", D + "/index.html")
 convertir("about-v3.html", D + "/about.html")
 # Landings en subcarpeta: archivo de origen -> carpeta (rutas absolutas porque viven en una subcarpeta)
 LANDINGS = [("hub.html", "hub"), ("programa-de-posicionamiento.html", "programa-de-posicionamiento"), ("clases-zoom.html", "clases-zoom")]
-for origen_html, carpeta in LANDINGS:
-    os.makedirs(D + "/" + carpeta)
+# Instagram: aquí solo va la plantilla; publicar/instagram.py crea instagram/index.html con las publicaciones
+PAGINAS = [(origen, f"{c}/index.html") for origen, c in LANDINGS] + [("instagram.html", "instagram/plantilla.html")]
+for origen_html, salida in PAGINAS:
+    os.makedirs(os.path.dirname(f"{D}/{salida}"), exist_ok=True)
     h = open(origen_html, encoding="utf-8").read()
     h = re.sub(r'(?<=["\s,])assets/', '/assets/', h)  # href, src, srcset, imagesrcset
     h = h.replace('href="about.html"', 'href="/about.html"').replace('href="privacy.html"', 'href="/privacy.html"').replace('href="terms.html"', 'href="/terms.html"')
     h = h.replace('<link rel="stylesheet" href="/assets/milton-v3.css">', '<link rel="stylesheet" href="/assets/site.min.css">')
     h = h.replace('\n<link rel="stylesheet" href="/assets/contact-widget.css">', '').replace("/assets/contact-widget-v3.js", "/assets/contact-widget.min.js")
-    open(D + "/" + carpeta + "/index.html", "w", encoding="utf-8").write(h)
+    open(f"{D}/{salida}", "w", encoding="utf-8").write(h)
 for origen, destino in [("publicar/robots.txt", "robots.txt"), ("publicar/sitemap.xml", "sitemap.xml"),
                         ("publicar/llms.txt", "llms.txt"), ("publicar/404.html", "404.html"),
                         ("assets/icons/favicon.ico", "favicon.ico"),
@@ -119,7 +121,7 @@ for f in LEGALES:
 
 # Copiar solo lo que se usa
 refs = set()
-fuentes = [D + "/index.html", D + "/about.html", *[D + "/" + c + "/index.html" for _, c in LANDINGS], D + "/manifest.webmanifest", D + "/assets/site.min.css", *[D + "/" + f for f in LEGALES],
+fuentes = [D + "/instagram/plantilla.html", D + "/index.html", D + "/about.html", *[D + "/" + c + "/index.html" for _, c in LANDINGS], D + "/manifest.webmanifest", D + "/assets/site.min.css", *[D + "/" + f for f in LEGALES],
            D + "/assets/contact-widget.min.js", "assets/agenda-modal.js", "assets/menu-v3.js", "assets/i18n.js", "assets/proyectos.js"]
 for p in fuentes:
     t = open(p, encoding="utf-8").read()
