@@ -106,11 +106,11 @@
     }
   ];
 
-  var tr = function (s) { return window.MDI18n ? window.MDI18n.t(s) : s; };
+  var tr = function (s, a) { return window.MDI18n ? window.MDI18n.t(s, a) : (a ? s.replace(/\{(\d+)\}/g, function (_, i) { return a[+i]; }) : s); };
   var esc = function (s) { return String(s == null ? '' : s).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;'); };
 
   function mensaje(p) {
-    return 'Hola Milton, vengo desde tu sección de proyectos ejecutados. Vi el proyecto «' + p.titulo + '» y quiero conversar sobre algo parecido para mi negocio.';
+    return tr('Hola Milton, vengo desde tu sección de proyectos ejecutados. Vi el proyecto «') + p.titulo + tr('» y quiero conversar sobre algo parecido para mi negocio.');
   }
 
   function card(p, i) {
@@ -152,7 +152,7 @@
       modal.innerHTML = '<div class="pj-box"><button type="button" class="pj-x" aria-label="Cerrar">&times;</button>' +
         '<div class="pj-mmedia">' +
           (p.imagen ? '<img class="pj-mimg' + (p.ajuste === 'contain' ? ' fit' : '') + '" src="' + esc(p.imagen) + '" alt="' + esc(p.alt || p.titulo) + '">' : '') +
-          (multi ? '<div class="pj-nav"><button type="button" class="pj-prev" aria-label="Proyecto anterior">←</button><span aria-live="polite">' + (i + 1) + ' de ' + n + '</span><button type="button" class="pj-next" aria-label="Proyecto siguiente">→</button></div>' : '') +
+          (multi ? '<div class="pj-nav"><button type="button" class="pj-prev" aria-label="Proyecto anterior">←</button><span aria-live="polite">' + tr('{0} de {1}', [i + 1, n]) + '</span><button type="button" class="pj-next" aria-label="Proyecto siguiente">→</button></div>' : '') +
         '</div>' +
         '<div class="pj-mcol"><div class="pj-mscroll">' + (p.categoria ? '<p class="kick">' + esc(p.categoria) + '</p>' : '') +
           '<h3 id="pj-mt">' + esc(p.titulo) + '</h3>' +
