@@ -14,7 +14,7 @@
      lema       frase que explica qué hace el proyecto (portada de la tarjeta); fondo / acento: colores
      marca      sin imagen: texto del panel de marca que ocupa su lugar (opcional)
      alt        descripción de la imagen
-     enlace     URL del proyecto (opcional): botón «Ver el proyecto» en el pop-up, abre en pestaña aparte; enlaceTexto cambia el texto del botón  */
+     enlace     URL del proyecto (opcional): botón «Ver el proyecto» en el pop-up, abre en pestaña aparte; enlaceTexto cambia el texto del botón; enlaceCard, el del enlace de la tarjeta  */
 (function () {
   var PROYECTOS = [
     {
@@ -77,7 +77,7 @@
       enlace: '/hub'
     },
     {
-      id: 'seo-total-articulos', enlace: '/hub', enlaceTexto: 'Conocer el HUB', imagen: '/assets/proyectos/seo-total-articulos.svg', alt: 'Portada de SEO Total Artículos', titulo: 'SEO Total Artículos', categoria: 'Aplicación del HUB · Contenido',
+      id: 'seo-total-articulos', enlace: '/hub', enlaceTexto: 'Conocer el HUB', enlaceCard: 'Conocer el HUB', imagen: '/assets/proyectos/seo-total-articulos.svg', alt: 'Portada de SEO Total Artículos', titulo: 'SEO Total Artículos', categoria: 'Aplicación del HUB · Contenido',
       resumen: 'Crea artículos pensados para que tu negocio aparezca en Google, Bing y las respuestas de la inteligencia artificial.',
       detalle: [
         'Es el sistema que produce los artículos de una empresa con un objetivo claro: que tus posibles clientes te encuentren y confíen en ti antes de contratarte.',
@@ -86,7 +86,7 @@
       resultados: ['Más oportunidades de aparecer en Google y Bing', 'Presencia en las búsquedas con inteligencia artificial', 'Confianza del cliente antes del primer contacto']
     },
     {
-      id: 'seo-total-redes', enlace: '/hub', enlaceTexto: 'Conocer el HUB', imagen: '/assets/proyectos/seo-total-redes.svg', alt: 'Portada de SEO Total Redes', titulo: 'SEO Total Redes', categoria: 'Aplicación del HUB · Redes sociales',
+      id: 'seo-total-redes', enlace: '/hub', enlaceTexto: 'Conocer el HUB', enlaceCard: 'Conocer el HUB', imagen: '/assets/proyectos/seo-total-redes.svg', alt: 'Portada de SEO Total Redes', titulo: 'SEO Total Redes', categoria: 'Aplicación del HUB · Redes sociales',
       resumen: 'Automatiza tus redes sociales con el contenido que ya genera interés en buscadores.',
       detalle: [
         'Aprovecha el contenido que ya funciona en Google y Bing para publicarlo en tus redes y blogs, y mantener activa y coherente tu presencia digital.',
@@ -122,8 +122,9 @@
       '<div class="pj-body">' +
       (p.categoria ? '<span class="n">' + esc(p.categoria) + '</span>' : '') +
       '<h3>' + esc(p.titulo) + '</h3><p>' + esc(p.resumen) + '</p>' +
-      '<button type="button" class="pj-open" data-pj="' + i + '" aria-haspopup="dialog">Ver proyecto <span aria-hidden="true">→</span></button>' +
-      '</div></article>';
+      '<div class="pj-links"><button type="button" class="pj-open" data-pj="' + i + '" aria-haspopup="dialog">Ver proyecto <span aria-hidden="true">→</span></button>' +
+      (p.enlace ? '<a class="pj-site" href="' + esc(p.enlace) + '" target="_blank" rel="noopener noreferrer" data-no-qr>' + esc(p.enlaceCard || 'Visitar sitio') + ' <span aria-hidden="true">↗</span></a>' : '') +
+      '</div></div></article>';
   }
 
   function build() {
