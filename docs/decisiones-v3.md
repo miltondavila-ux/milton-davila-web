@@ -96,7 +96,7 @@ Verificador automático: `python3 docs/verificar-decisiones.py` (debe terminar e
 - HERO: `assets/fotos/ia/hero-sonrisa-qr` (brazos cruzados, QR en la camiseta).
 - Sección 4: `assets/fotos/ia/reunion-qr` (sala de reuniones, QR en la camiseta).
 - Sesiones: `assets/fotos/playa/camisa-blanca-manos-cintura`.
-- Cierre: `assets/fotos/ia/creador-contenido`. Escenario: `assets/fotos/evento/escenario-01`.
+- Escenario: `assets/fotos/evento/escenario-01`.
 
 ## Agenda (TidyCal)
 - Sesión de 10 min: botón "Agendar" → https://tidycal.com/miltondavila/10-minutos-con-milton-davila en **ventana flotante** (`assets/agenda-modal.js`; carga el embed.js oficial de TidyCal solo al pulsar "Agendar"; Ctrl/Cmd+clic o sin JS abre pestaña nueva). Requiere en `publicar/_headers`: `frame-src https://tidycal.com` y `script-src … https://asset-tidycal.b-cdn.net` (ya agregados).
@@ -128,3 +128,4 @@ Verificador automático: `python3 docs/verificar-decisiones.py` (debe terminar e
 - Dilcia: la tarjeta usa la captura del sitio NUEVO (en revisión), sin hipervínculo. No enlazar propiedades-usa.com (es el sitio viejo).
 - SEO Total Artículos / Redes no tienen enlace (sistemas internos del HUB).
 - Imágenes: las tarjetas y el pop-up usan la imagen OG de cada sitio (completa, sin recortes). Decisión de Milton: no usar capturas del panel (800 px, borrosas). SEO Total Artículos, SEO Total Redes y Blog AI no tienen OG propia: portadas SVG diseñadas (1200×630, estilo de las OG de miltondavila.com) en `assets/proyectos/*.svg`.
+- Se quitó la sección de cierre «Cuéntame qué está frenando tu negocio» (repetía el formulario «¿Qué necesitas resolver?»). Decisión de Milton.

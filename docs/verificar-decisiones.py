@@ -52,7 +52,7 @@ for t in [
     check(t in body, f"Falta el texto aprobado: {t[:70]}")
 
 # Imágenes aprobadas
-for img in ["ia/hero-sonrisa-qr", "ia/reunion-qr", "playa/camisa-blanca-manos-cintura", "ia/creador-contenido"]:
+for img in ["ia/hero-sonrisa-qr", "ia/reunion-qr", "playa/camisa-blanca-manos-cintura"]:
     check(f"assets/fotos/{img}" in src, f"Falta la imagen aprobada: {img}")
     check(os.path.exists(os.path.join(ROOT, f"assets/fotos/{img}.webp")), f"No existe el archivo: {img}.webp")
 for viejo in ["hero-brazos-cruzados", "reunion-grupo-03", "camisa-blanca-sonrisa"]:
