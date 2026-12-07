@@ -58,6 +58,11 @@ for img in ["ia/hero-sonrisa-qr", "ia/reunion-qr", "playa/camisa-blanca-manos-ci
 for viejo in ["hero-brazos-cruzados", "reunion-grupo-03", "camisa-blanca-sonrisa"]:
     check(viejo not in src, f"Reapareció una imagen anterior: {viejo}")
 
+# Orden de las secciones del home (decidido por Milton 2026-12-06: de la necesidad del cliente a la acción)
+_orden = ['class="hero', 'class="askband"', 'id="necesidades"', 'class="rest talk"', 'id="rubros"', 'id="proceso"', 'id="opiniones"',
+          'class="stage"', 'id="hub"', 'id="preguntas"', 'id="sesiones"']
+_pos = [src.find(x) for x in _orden]
+check(all(x >= 0 for x in _pos) and _pos == sorted(_pos), 'Las secciones del home no están en el orden aprobado: ' + ' > '.join(_orden))
 check('tidycal.com/miltondavila/10-minutos-con-milton-davila' in src, 'Falta el enlace de agenda de 10 minutos')
 check('data-agenda' in src and 'assets/agenda-modal.js' in src, 'Falta la ventana flotante de agenda')
 check(os.path.exists(os.path.join(ROOT, 'assets/agenda-modal.js')), 'Falta assets/agenda-modal.js')
