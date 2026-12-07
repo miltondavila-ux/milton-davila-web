@@ -58,14 +58,19 @@ for f in ("index.html", "about.html"):
     s = s.replace("assets/contact-widget-v3.js", "assets/contact-widget.min.js")
     open(p, "w", encoding="utf-8").write(s)
 
+# Páginas legales (enlazadas desde el pie de todas las páginas)
+LEGALES = ["privacy.html", "terms.html"]
+for f in LEGALES:
+    shutil.copy(f, D + "/" + f)
+
 # Copiar solo lo que se usa
 refs = set()
-fuentes = [D + "/index.html", D + "/about.html", *[D + "/" + c + "/index.html" for _, c in LANDINGS], D + "/manifest.webmanifest", D + "/assets/site.min.css",
+fuentes = [D + "/index.html", D + "/about.html", *[D + "/" + c + "/index.html" for _, c in LANDINGS], D + "/manifest.webmanifest", D + "/assets/site.min.css", *[D + "/" + f for f in LEGALES],
            D + "/assets/contact-widget.min.js", "assets/agenda-modal.js", "assets/menu-v3.js", "assets/i18n.js", "assets/proyectos.js"]
 for p in fuentes:
     t = open(p, encoding="utf-8").read()
     refs |= set(re.findall(r"assets/[A-Za-z0-9_\-./]+\.(?:webp|png|jpg|jpeg|svg|ico|woff2|json|js|css|webmanifest)", t))
-for css in ("assets/milton-v3.css", "assets/contact-widget.css", "assets/ask-section.css"):
+for css in ("assets/milton-v2.css", "assets/milton-v3.css", "assets/contact-widget.css", "assets/ask-section.css"):
     t = open(css, encoding="utf-8").read()
     for u in re.findall(r'url\(["\']?([^)"\']+)', t):
         if not u.startswith(("data:", "http")):
