@@ -136,3 +136,8 @@ Orden anterior: Hero · ¿Qué necesitas resolver? · Necesidades · Pausa · Ru
 Por qué: el visitante primero se reconoce (problema, sector), luego entiende cómo se trabaja, luego ve pruebas (casos y opiniones) y recién después se le pide agendar; las preguntas frecuentes resuelven dudas justo antes del cierre. Antes, el cierre quedaba en medio de la página y la página terminaba en preguntas y proyectos, sin una acción final.
 Se respeta: «Conoce mi HUB» antes de Sesiones privadas; la barra «¿Qué necesitas resolver?» pegada a Necesidades (mismo fondo, sin línea). Fondos alternados: el HUB pasó a fondo claro (--soft) para no quedar pegado a otra sección blanca. Enlaces del pie reordenados (Necesidades, Soluciones, Opiniones, Sesiones privadas, Blog, Quién está detrás). El verificador comprueba este orden.
 Confirmado por Milton (2026-12-06): las cifras «+3.000» y «20+ años» están bien.
+
+## Menú superior (2026-12-06, pedido de Milton: agregar la landing del HUB y reordenar)
+- Orden nuevo en las 5 páginas (y en el menú del celular, que se arma desde el mismo `<nav>`): **Soluciones · El HUB (/hub) · Clases · Sesiones · Blog · Quién está detrás** + botón Hablemos.
+- Criterio: primero lo que ofrece (soluciones, HUB), luego cómo trabajar con Milton (clases, sesiones), al final contenido y confianza (blog, quién está detrás).
+- En /hub, «El HUB» lleva `aria-current="page"`.
