@@ -2,7 +2,7 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1" xmlns:xhtml="http://www.w3.org/1999/xhtml">
   <url>
     <loc>https://miltondavila.com/</loc>
-    <lastmod>2026-11-02</lastmod>
+    <lastmod>2026-12-07</lastmod>
     <changefreq>monthly</changefreq>
     <priority>1.0</priority>
     <xhtml:link rel="alternate" hreflang="es" href="https://miltondavila.com/"/>
@@ -13,7 +13,7 @@
   </url>
   <url>
     <loc>https://miltondavila.com/about.html</loc>
-    <lastmod>2026-11-02</lastmod>
+    <lastmod>2026-12-07</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="es" href="https://miltondavila.com/about.html"/>
@@ -23,33 +23,33 @@
     </image:image>
   </url>
   <url>
-    <loc>https://miltondavila.com/hub</loc>
-    <lastmod>2026-11-18</lastmod>
+    <loc>https://miltondavila.com/hub/</loc>
+    <lastmod>2026-12-07</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
-    <xhtml:link rel="alternate" hreflang="es" href="https://miltondavila.com/hub"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://miltondavila.com/hub/"/>
     <image:image>
       <image:loc>https://miltondavila.com/assets/og/og-hub.jpg</image:loc>
       <image:title>Panel «Mis aplicaciones» de El HUB de Milton Dávila</image:title>
     </image:image>
   </url>
   <url>
-    <loc>https://miltondavila.com/programa-de-posicionamiento</loc>
-    <lastmod>2026-11-19</lastmod>
+    <loc>https://miltondavila.com/programa-de-posicionamiento/</loc>
+    <lastmod>2026-12-07</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
-    <xhtml:link rel="alternate" hreflang="es" href="https://miltondavila.com/programa-de-posicionamiento"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://miltondavila.com/programa-de-posicionamiento/"/>
     <image:image>
-      <image:loc>https://miltondavila.com/assets/og/og-home.jpg</image:loc>
+      <image:loc>https://miltondavila.com/assets/og/og-posicionamiento.jpg</image:loc>
       <image:title>Programa de Posicionamiento de Milton Dávila: aparece en Google, Bing y la IA</image:title>
     </image:image>
   </url>
   <url>
-    <loc>https://miltondavila.com/clases-zoom</loc>
-    <lastmod>2026-12-02</lastmod>
+    <loc>https://miltondavila.com/clases-zoom/</loc>
+    <lastmod>2026-12-07</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
-    <xhtml:link rel="alternate" hreflang="es" href="https://miltondavila.com/clases-zoom"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://miltondavila.com/clases-zoom/"/>
     <image:image>
       <image:loc>https://miltondavila.com/assets/og/og-clases-zoom.jpg</image:loc>
       <image:title>Clases en Zoom de marketing digital e IA con Milton Dávila</image:title>

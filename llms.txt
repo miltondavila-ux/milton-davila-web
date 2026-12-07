@@ -6,10 +6,16 @@
 
 - [Inicio](https://miltondavila.com/): problemas que resuelve, sectores que atiende, sesiones privadas (con agenda), reseñas y preguntas frecuentes.
 - [Quién es Milton Dávila](https://miltondavila.com/about.html): trayectoria, forma de trabajar, plataformas que creó y reseñas.
-- [El HUB](https://miltondavila.com/hub): invitación a conectarse con El HUB (hub.lasolucionweb.net): crear artículos, automatizar redes sociales y crear agentes de IA.
-- [Programa de Posicionamiento](https://miltondavila.com/programa-de-posicionamiento): 2 sesiones personalizadas de 60 minutos para posicionar un negocio en Google, Bing y las búsquedas con IA. $799 en un pago (precio de referencia $899), 2 cuotas de $425 o 3 cuotas de $300. No es suscripción. Se contrata en el HUB.
-- [Clases en Zoom](https://miltondavila.com/clases-zoom): preguntas y respuestas en vivo sobre marketing digital e IA para negocios, todos los lunes y miércoles de 9:30 a 10:30 AM hora de Miami. Enlace de Zoom: https://us02web.zoom.us/j/84042991806
+- [El HUB](https://miltondavila.com/hub/): invitación a conectarse con El HUB (hub.lasolucionweb.net): crear artículos, automatizar redes sociales y crear agentes de IA.
+- [Programa de Posicionamiento](https://miltondavila.com/programa-de-posicionamiento/): 2 sesiones personalizadas de 60 minutos para posicionar un negocio en Google, Bing y las búsquedas con IA. $799 en un pago (precio de referencia $899), 2 cuotas de $425 o 3 cuotas de $300. No es suscripción. Se contrata en el HUB.
+- [Clases en Zoom](https://miltondavila.com/clases-zoom/): preguntas y respuestas en vivo sobre marketing digital e IA para negocios, todos los lunes y miércoles de 9:30 a 10:30 AM hora de Miami. Enlace de Zoom: https://us02web.zoom.us/j/84042991806
 - [Blog](https://blog.miltondavila.com): artículos y guías de marketing digital y automatización.
+
+## Proyectos ejecutados
+
+Rafael Zuzolo, Seguros de Salud y Vida, Wheel Deco, Dilcia Pankonin, MiltonDavila.com, El HUB, SEO Total Artículos, SEO Total Redes, Blog AI. Resumen de cada uno en https://miltondavila.com/#proyectos
+
+Texto completo del sitio: https://miltondavila.com/llms-full.txt
 
 ## Qué hace
 
@@ -28,7 +34,7 @@ Bienes raíces (Estados Unidos e Hispanoamérica), seguros, abogados, salud (mé
 
 10MinutesWebsite, La Solución Web, El HUB y SEO Total.
 
-El HUB (https://miltondavila.com/hub; acceso en https://hub.lasolucionweb.net/; aplicaciones en https://www.lasolucionweb.com/es/aplicaciones/) reúne en un solo lugar las aplicaciones que Milton construyó para dar productividad y posicionamiento a las empresas: crear artículos, automatizar redes sociales y crear agentes de IA para atender clientes.
+El HUB (https://miltondavila.com/hub/; acceso en https://hub.lasolucionweb.net/; aplicaciones en https://www.lasolucionweb.com/es/aplicaciones/) reúne en un solo lugar las aplicaciones que Milton construyó para dar productividad y posicionamiento a las empresas: crear artículos, automatizar redes sociales y crear agentes de IA para atender clientes.
 
 ## Sesiones privadas
 
