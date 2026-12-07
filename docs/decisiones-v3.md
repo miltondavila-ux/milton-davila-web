@@ -121,3 +121,10 @@ Verificador automático: `python3 docs/verificar-decisiones.py` (debe terminar e
 ## Pendientes conocidos (no resueltos todavía)
 - TidyCal (actualizado 2026-11-01 por Claude con permiso de Milton): 10 min → título "Conversación de 10 minutos con Milton Dávila" + descripción general; 20 min → duración 20 y encabezado corregido; 60 min → título "Sesión de estrategia de 60 minutos con Milton Dávila" + descripción general. Se conservaron los "Detalles importantes" (Zoom, WhatsApp). No se tocaron otros tipos de reserva (Co Sponsorship, Consultoría de IA, Seguros, Primera Cita, Configuración Total), que siguen visibles en tidycal.com/miltondavila.
 - Datos por confirmar: "+3.000", "20+ años / Desde 1997", reseñas 5,0 / 249, enlace de calendario con pago, blog.miltondavila.com activo.
+
+## Proyectos ejecutados (2026-12-06)
+- Sección al final de home, Sobre mí, HUB, Clases Zoom y Programa de posicionamiento, generada por `assets/proyectos.js` (lista única `PROYECTOS`; si está vacía no se muestra). Pop-up con resumen y botón «Conversar con Milton» que abre el kit de contacto con el nombre del proyecto en el mensaje.
+- Milton decidió dejar **9 tarjetas** en esta sección (excepción a la regla de máx. 6): Rafael Zuzolo, Seguros de Salud y Vida, Wheel Deco, Dilcia Pankonin, MiltonDavila.com, El HUB, SEO Total Artículos, SEO Total Redes y Blog AI.
+- Dilcia: la tarjeta usa la captura del sitio NUEVO (en revisión), sin hipervínculo. No enlazar propiedades-usa.com (es el sitio viejo).
+- SEO Total Artículos / Redes no tienen enlace (sistemas internos del HUB).
+- Imágenes: las tarjetas y el pop-up usan la imagen OG de cada sitio (completa, sin recortes). Decisión de Milton: no usar capturas del panel (800 px, borrosas). SEO Total Artículos, SEO Total Redes y Blog AI no tienen OG propia: portadas SVG diseñadas (1200×630, estilo de las OG de miltondavila.com) en `assets/proyectos/*.svg`.
