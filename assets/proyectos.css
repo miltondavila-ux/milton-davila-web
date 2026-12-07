@@ -11,9 +11,11 @@
 .pj-shot.fit{border-radius:0;box-shadow:none;filter:drop-shadow(0 10px 16px rgba(0,0,0,.4))}
 .pj-body{display:flex;flex-direction:column;flex:1;padding:26px 28px 28px}
 .pj-body p{flex:1}
-.pj-open{align-self:flex-start;margin-top:18px;background:none;border:0;padding:0;font:inherit;font-weight:700;font-size:.95rem;color:var(--blue);cursor:pointer}
+.pj-links{display:flex;flex-wrap:wrap;align-items:center;gap:8px 22px;margin-top:18px}
+.pj-card .pj-site{color:var(--navy);font-weight:700;font-size:.95rem;text-decoration:none;margin-top:0}.pj-card .pj-site:hover{color:var(--blue);text-decoration:underline}
+.pj-open{background:none;border:0;padding:0;font:inherit;font-weight:700;font-size:.95rem;color:var(--blue);cursor:pointer}
 .pj-open:hover{text-decoration:underline}
-.pj-open:focus-visible,.pj-x:focus-visible,.pj-view:focus-visible{outline:3px solid var(--navy);outline-offset:3px;border-radius:6px}
+.pj-open:focus-visible,.pj-site:focus-visible,.pj-x:focus-visible,.pj-view:focus-visible{outline:3px solid var(--navy);outline-offset:3px;border-radius:6px}
 .pj-lock{overflow:hidden}
 .pj-modal{position:fixed;inset:0;z-index:150;display:flex;align-items:center;justify-content:center;padding:16px;background:rgba(7,26,73,.62);backdrop-filter:blur(4px)}
 .pj-modal[hidden]{display:none}
