@@ -126,5 +126,5 @@ Verificador automático: `python3 docs/verificar-decisiones.py` (debe terminar e
 - Sección al final de home, Sobre mí, HUB, Clases Zoom y Programa de posicionamiento, generada por `assets/proyectos.js` (lista única `PROYECTOS`; si está vacía no se muestra). Pop-up con resumen y botón «Conversar con Milton» que abre el kit de contacto con el nombre del proyecto en el mensaje.
 - Milton decidió dejar **9 tarjetas** en esta sección (excepción a la regla de máx. 6): Rafael Zuzolo, Seguros de Salud y Vida, Wheel Deco, Dilcia Pankonin, MiltonDavila.com, El HUB, SEO Total Artículos, SEO Total Redes y Blog AI.
 - Dilcia: la tarjeta usa la captura del sitio NUEVO (en revisión), sin hipervínculo. No enlazar propiedades-usa.com (es el sitio viejo).
-- SEO Total Artículos / Redes no tienen imagen ni enlace (sistemas internos del HUB): panel de marca.
-- Capturas: en ventana de 1000×625 (diseño de escritorio con texto legible), 800×500 webp en `assets/proyectos/`.
+- SEO Total Artículos / Redes no tienen enlace (sistemas internos del HUB).
+- Imágenes: las tarjetas y el pop-up usan la imagen OG de cada sitio (completa, sin recortes). Decisión de Milton: no usar capturas del panel (800 px, borrosas). SEO Total Artículos, SEO Total Redes y Blog AI no tienen OG propia: portadas SVG diseñadas (1200×630, estilo de las OG de miltondavila.com) en `assets/proyectos/*.svg`.
