@@ -22,7 +22,7 @@ Verificador automático: `python3 docs/verificar-decisiones.py` (debe terminar e
 | HERO · párrafo 2 (negrita) | Empezamos con una conversación de 10 minutos, sin costo. |
 | Barra de mensaje | Centrada: "Hablemos de tu necesidad" / "¿Qué necesitas resolver?" |
 | Problema 06 | **Quiero construir algo propio para mi empresa** — Si puedes explicar lo que necesitas, diseñamos el sistema o la herramienta a la medida. |
-| Problemas (6) | "¿Qué está frenando tu negocio?" — "No tienes que saber de tecnología. Solo elige el problema que más se parezca al tuyo." |
+| Problemas (3 tarjetas, 2 problemas cada una) | "¿Qué está frenando tu negocio?" — "No tienes que saber de tecnología. Solo elige el problema que más se parezca al tuyo." |
 | Sección 4 (pausa) | Hoy mismo alguien está buscando lo que tú vendes.<br>**¿Te va a encontrar a ti?** — botón "Quiero que me encuentren →" |
 | Sectores (6 tarjetas) | Real Estate · Seguros · Abogados · Salud (médicos, clínicas y hospitales) · Empresas y negocios · Marca personal. Línea final: "¿No ves tu sector? Escríbeme…" |
 | Sesiones | **Habla conmigo y descubre tu siguiente paso.** — "No importa si aún no sabes qué necesitas. Me cuentas cómo está tu negocio y lo vemos juntos." |
