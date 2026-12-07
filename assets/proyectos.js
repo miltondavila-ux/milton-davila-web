@@ -11,13 +11,14 @@
      detalle    párrafo(s) del resumen en la ventana (array de textos)
      resultados lista corta de logros (array de textos; opcional)
      imagen     ruta de la imagen (opcional); ajuste: 'contain' para imágenes con transparencia
+     lema       frase que explica qué hace el proyecto (portada de la tarjeta); fondo / acento: colores
      marca      sin imagen: texto del panel de marca que ocupa su lugar (opcional)
      alt        descripción de la imagen
      enlace     URL del proyecto en vivo (opcional)  */
 (function () {
   var PROYECTOS = [
     {
-      id: 'rafael-zuzolo', imagen: '/assets/proyectos/rafael-zuzolo.webp', alt: 'Captura de la portada de rafaelzuzolo.com', titulo: 'Rafael Zuzolo', categoria: 'Bienes raíces · Miami',
+      id: 'rafael-zuzolo', lema: 'Comprar, invertir, vender o rentar en Miami', fondo: '#0b0b0b', acento: '#c9a84c', imagen: '/assets/proyectos/rafael-zuzolo.webp', alt: 'Captura de la portada de rafaelzuzolo.com', titulo: 'Rafael Zuzolo', categoria: 'Bienes raíces · Miami',
       resumen: 'Un sitio que le habla a cada tipo de cliente según su situación: comprar, invertir, vender o rentar.',
       detalle: [
         'Rafael es Broker Associate en Miami desde 2012 y su sitio no es un catálogo de propiedades: empieza preguntando «¿cuál es tu situación hoy?» y lleva a cada persona por el camino que le corresponde.',
@@ -27,7 +28,7 @@
       enlace: 'https://www.rafaelzuzolo.com/'
     },
     {
-      id: 'seguros-salud-vida', imagen: '/assets/proyectos/seguros-salud-vida.webp', alt: 'Captura de la portada de segurosdesaludyvida.com', titulo: 'Seguros de Salud y Vida', categoria: 'Seguros · Florida',
+      id: 'seguros-salud-vida', lema: 'Seguros de salud y vida, explicados en español', fondo: '#0a4fa3', acento: '#ffffff', imagen: '/assets/proyectos/seguros-salud-vida.webp', alt: 'Captura de la portada de segurosdesaludyvida.com', titulo: 'Seguros de Salud y Vida', categoria: 'Seguros · Florida',
       resumen: 'Un sitio en español que convierte un tema difícil, los seguros, en pasos simples y en conversaciones por WhatsApp.',
       detalle: [
         'Lorena Álvarez atiende familias hispanas en Florida. El sitio parte de la situación real de la persona (cambio de familia, trabajo por cuenta propia, pérdida de cobertura, dudas migratorias) y no de un listado de productos.',
@@ -37,7 +38,7 @@
       enlace: 'https://www.segurosdesaludyvida.com/'
     },
     {
-      id: 'wheel-deco', imagen: '/assets/proyectos/wheel-deco.webp', alt: 'Captura de la portada de wheeldeco-plus.com', titulo: 'Wheel Deco', categoria: 'Negocio local · Miami',
+      id: 'wheel-deco', lema: 'Accesorios para camionetas con instalación profesional', fondo: '#16181b', acento: '#ff6a13', imagen: '/assets/proyectos/wheel-deco.webp', alt: 'Captura de la portada de wheeldeco-plus.com', titulo: 'Wheel Deco', categoria: 'Negocio local · Miami',
       resumen: 'De un taller familiar con décadas de historia a un catálogo en línea que atiende preguntas por SMS y WhatsApp.',
       detalle: [
         'Wheel Deco lleva desde 1996 en el sur de la Florida vendiendo accesorios para camionetas con instalación profesional. Su sitio presenta las cuatro colecciones principales, explica el servicio de instalación y deja claro dónde está el local, el horario y cómo llegar.',
@@ -47,7 +48,7 @@
       enlace: 'https://wheeldeco-plus.com/'
     },
     {
-      id: 'propiedades-usa', imagen: '/assets/proyectos/propiedades-usa.webp', alt: 'Captura de la portada del sitio de Dilcia Pankonin', titulo: 'Dilcia Pankonin', categoria: 'Bienes raíces · Florida y Honduras',
+      id: 'propiedades-usa', lema: 'Compra, venta e inversión en bienes raíces', fondo: '#0b1f4a', acento: '#c8102e', imagen: '/assets/proyectos/propiedades-usa.webp', alt: 'Captura de la portada del sitio de Dilcia Pankonin', titulo: 'Dilcia Pankonin', categoria: 'Bienes raíces · Florida y Honduras',
       resumen: 'Un sitio corporativo que conecta a quienes compran, venden o invierten en Estados Unidos con quienes quieren volver a su país.',
       detalle: [
         'Dilcia es agente en Florida desde 2007 y trabaja con RE/MAX Concierge Realty. Su sitio no es un listado de propiedades: pregunta «¿en qué podemos ayudarte?» y lleva a cada persona por su camino: vender en Estados Unidos, regresar a su país, comprar o invertir.',
@@ -56,7 +57,7 @@
       resultados: ['Cuatro caminos claros según lo que necesita el cliente', 'Pensado para clientes en Estados Unidos y Centroamérica', 'Contacto en un paso, en español e inglés']
     },
     {
-      id: 'milton-davila', imagen: '/assets/proyectos/milton-davila.webp', alt: 'Captura de la portada de miltondavila.com', titulo: 'MiltonDavila.com', categoria: 'Marca personal · Sistemas e IA',
+      id: 'milton-davila', lema: 'Sistemas, IA y automatización para empresas', fondo: '#071a49', acento: '#ff6a13', imagen: '/assets/proyectos/milton-davila.webp', alt: 'Captura de la portada de miltondavila.com', titulo: 'MiltonDavila.com', categoria: 'Marca personal · Sistemas e IA',
       resumen: 'Mi propio sitio: habla de los problemas del negocio y lleva al visitante a una conversación en un solo paso.',
       detalle: [
         'Está construido con la misma idea que aplico a mis clientes: empezar por el problema que la persona quiere resolver, hablar en palabras simples y ofrecer un siguiente paso claro.',
@@ -66,7 +67,7 @@
       enlace: 'https://miltondavila.com/'
     },
     {
-      id: 'el-hub', imagen: '/assets/proyectos/hub.webp', ajuste: 'contain', alt: 'Panel «Mis aplicaciones» de El HUB, en computadora y celular', titulo: 'El HUB', categoria: 'Plataforma de aplicaciones',
+      id: 'el-hub', lema: 'Todas tus aplicaciones en un solo lugar', fondo: '#071a49', acento: '#ff6a13', imagen: '/assets/proyectos/hub.webp', ajuste: 'contain', alt: 'Panel «Mis aplicaciones» de El HUB, en computadora y celular', titulo: 'El HUB', categoria: 'Plataforma de aplicaciones',
       resumen: 'Un solo lugar con las aplicaciones que construí para que una empresa se encuentre, publique y atienda mejor.',
       detalle: [
         'El HUB reúne en un panel las herramientas que le dan productividad y posicionamiento a una empresa, sin que el dueño tenga que saber de tecnología.',
@@ -76,7 +77,7 @@
       enlace: '/hub'
     },
     {
-      id: 'seo-total-articulos', marca: 'SEO Total Artículos', titulo: 'SEO Total Artículos', categoria: 'Aplicación del HUB · Contenido',
+      id: 'seo-total-articulos', lema: 'Artículos que te posicionan en Google y en la IA', fondo: '#071a49', acento: '#ff6a13', marca: 'SEO Total Artículos', titulo: 'SEO Total Artículos', categoria: 'Aplicación del HUB · Contenido',
       resumen: 'Crea artículos pensados para que tu negocio aparezca en Google, Bing y las respuestas de la inteligencia artificial.',
       detalle: [
         'Es el sistema que produce los artículos de una empresa con un objetivo claro: que tus posibles clientes te encuentren y confíen en ti antes de contratarte.',
@@ -85,7 +86,7 @@
       resultados: ['Más oportunidades de aparecer en Google y Bing', 'Presencia en las búsquedas con inteligencia artificial', 'Confianza del cliente antes del primer contacto']
     },
     {
-      id: 'seo-total-redes', marca: 'SEO Total Redes', titulo: 'SEO Total Redes', categoria: 'Aplicación del HUB · Redes sociales',
+      id: 'seo-total-redes', lema: 'Automatiza tus redes sociales', fondo: '#071a49', acento: '#ff6a13', marca: 'SEO Total Redes', titulo: 'SEO Total Redes', categoria: 'Aplicación del HUB · Redes sociales',
       resumen: 'Automatiza tus redes sociales con el contenido que ya genera interés en buscadores.',
       detalle: [
         'Aprovecha el contenido que ya funciona en Google y Bing para publicarlo en tus redes y blogs, y mantener activa y coherente tu presencia digital.',
@@ -94,7 +95,7 @@
       resultados: ['Redes activas sin trabajo manual repetido', 'Un mismo contenido, aprovechado en varios canales', 'Presencia digital más sólida']
     },
     {
-      id: 'blog-ai', imagen: '/assets/proyectos/blog-ai.webp', alt: 'Captura del blog de miltondavila.com', titulo: 'Blog AI', categoria: 'Aplicación del HUB · Blog',
+      id: 'blog-ai', lema: 'Un blog listo para Google y para la IA', fondo: '#071a49', acento: '#ff6a13', imagen: '/assets/proyectos/blog-ai.webp', alt: 'Captura del blog de miltondavila.com', titulo: 'Blog AI', categoria: 'Aplicación del HUB · Blog',
       resumen: 'El motor del blog de miltondavila.com: artículos ordenados por categorías, listos para Google y para la IA.',
       detalle: [
         'Blog AI es la aplicación que da vida al blog de este sitio. Publica artículos con categorías, buscador y página propia para cada tema, escritos para responder lo que los clientes preguntan.',
@@ -114,7 +115,9 @@
 
   function card(p, i) {
     return '<article class="card pj-card">' +
-      (p.imagen ? '<img class="pj-img' + (p.ajuste === 'contain' ? ' fit' : '') + '" decoding="async" loading="lazy" src="' + esc(p.imagen) + '" alt="' + esc(p.alt || p.titulo) + '">'
+      (p.lema ? '<div class="pj-cover" style="--bg:' + esc(p.fondo || '#071a49') + ';--ac:' + esc(p.acento || '#ff6a13') + '"><strong class="pj-lema">' + esc(p.lema) + '</strong>' +
+          (p.imagen ? '<img class="pj-shot' + (p.ajuste === 'contain' ? ' fit' : '') + '" decoding="async" loading="lazy" src="' + esc(p.imagen) + '" alt="' + esc(p.alt || p.titulo) + '">' : '') + '</div>'
+        : p.imagen ? '<img class="pj-img' + (p.ajuste === 'contain' ? ' fit' : '') + '" decoding="async" loading="lazy" src="' + esc(p.imagen) + '" alt="' + esc(p.alt || p.titulo) + '">'
         : p.marca ? '<div class="pj-img pj-ph" aria-hidden="true"><span>' + esc(p.marca) + '</span></div>' : '') +
       '<div class="pj-body">' +
       (p.categoria ? '<span class="n">' + esc(p.categoria) + '</span>' : '') +
