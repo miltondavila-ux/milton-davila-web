@@ -27,7 +27,7 @@ body = text(src[src.index("<body"):])
 # Textos aprobados
 for t in [
     "Tecnología a la medida de tu empresa",
-    "Quiero construir algo propio para mi empresa",
+    "IA a mi medida",
     "Tu negocio necesita una solución tecnológica que funcione.",
     "Si tus clientes no te encuentran, si no apareces en las respuestas de la inteligencia artificial, si no les contestas a tiempo o si tu equipo pierde horas en tareas manuales, yo lo resuelvo.",
     "Empezamos con una conversación de 10 minutos, sin costo.",
@@ -45,7 +45,7 @@ for t in [
     "¿Cuánto cuesta trabajar con Milton?",
     "Desplegamos y acompañamos",
     "alrededor de lo que tu negocio necesita.",
-    "Cuéntame cómo trabajas y lo construyo: sistemas, integraciones y agentes de IA hechos para tu operación.",
+    "Usar IA y construir algo propio para mi empresa.",
     "Lo instalo dentro de tu operación, lo medimos y lo mejoramos contigo.",
     "Sí. Me conecto a tu CRM, correo, teléfono, calendarios y bases de datos, y construyo lo que falte para que tu equipo deje de copiar datos a mano.",
 ]:
