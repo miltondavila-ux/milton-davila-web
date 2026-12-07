@@ -142,17 +142,23 @@
     modal.className = 'pj-modal'; modal.setAttribute('role', 'dialog'); modal.setAttribute('aria-modal', 'true'); modal.setAttribute('aria-labelledby', 'pj-mt'); modal.hidden = true;
     document.body.appendChild(modal);
 
-    var last = null;
+    var last = null, cur = 0;
     function close() { modal.hidden = true; document.documentElement.classList.remove('pj-lock'); if (last) last.focus(); }
     function open(i, trigger) {
-      var p = PROYECTOS[i]; if (!p) return;
-      last = trigger;
+      var n = PROYECTOS.length; i = (i + n) % n;
+      var p = PROYECTOS[i]; cur = i;
+      if (trigger) last = trigger;
+      var multi = n > 1;
       modal.innerHTML = '<div class="pj-box"><button type="button" class="pj-x" aria-label="Cerrar">&times;</button>' +
-        (p.imagen ? '<div class="pj-mfig"><img class="pj-mimg' + (p.ajuste === 'contain' ? ' fit' : '') + '" src="' + esc(p.imagen) + '" alt="' + esc(p.alt || p.titulo) + '"></div>' : '') +
-        '<div class="pj-mbody">' + (p.categoria ? '<p class="kick">' + esc(p.categoria) + '</p>' : '') +
-        '<h3 id="pj-mt">' + esc(p.titulo) + '</h3>' +
-        (p.detalle || [p.resumen]).map(function (t) { return '<p>' + esc(t) + '</p>'; }).join('') +
-        (p.resultados && p.resultados.length ? '<ul>' + p.resultados.map(function (t) { return '<li>' + esc(t) + '</li>'; }).join('') + '</ul>' : '') +
+        '<div class="pj-mmedia">' +
+          (p.imagen ? '<img class="pj-mimg' + (p.ajuste === 'contain' ? ' fit' : '') + '" src="' + esc(p.imagen) + '" alt="' + esc(p.alt || p.titulo) + '">' : '') +
+          (multi ? '<div class="pj-nav"><button type="button" class="pj-prev" aria-label="Proyecto anterior">←</button><span aria-live="polite">' + (i + 1) + ' de ' + n + '</span><button type="button" class="pj-next" aria-label="Proyecto siguiente">→</button></div>' : '') +
+        '</div>' +
+        '<div class="pj-mcol"><div class="pj-mscroll">' + (p.categoria ? '<p class="kick">' + esc(p.categoria) + '</p>' : '') +
+          '<h3 id="pj-mt">' + esc(p.titulo) + '</h3>' +
+          (p.detalle || [p.resumen]).map(function (t) { return '<p>' + esc(t) + '</p>'; }).join('') +
+          (p.resultados && p.resultados.length ? '<ul class="pj-res">' + p.resultados.map(function (t) { return '<li>' + esc(t) + '</li>'; }).join('') + '</ul>' : '') +
+        '</div>' +
         '<div class="pj-acts"><button type="button" class="btn pj-talk">Conversar con Milton <span aria-hidden="true">→</span></button>' +
         (p.enlace ? '<a class="btn pj-view" href="' + esc(p.enlace) + '" target="_blank" rel="noopener noreferrer" data-no-qr>' + esc(p.enlaceTexto || 'Ver el proyecto') + ' <span aria-hidden="true">↗</span></a>' : '') +
         '</div></div></div>';
@@ -171,8 +177,18 @@
       var b = e.target.closest && e.target.closest('.pj-open');
       if (b) open(+b.getAttribute('data-pj'), b);
     });
-    modal.addEventListener('click', function (e) { if (e.target === modal || (e.target.classList && e.target.classList.contains('pj-x'))) close(); });
-    document.addEventListener('keydown', function (e) { if (e.key === 'Escape' && !modal.hidden) close(); });
+    modal.addEventListener('click', function (e) {
+      var t = e.target, c = t.classList;
+      if (t === modal || (c && c.contains('pj-x'))) close();
+      else if (c && c.contains('pj-prev')) { open(cur - 1); modal.querySelector('.pj-prev').focus(); }
+      else if (c && c.contains('pj-next')) { open(cur + 1); modal.querySelector('.pj-next').focus(); }
+    });
+    document.addEventListener('keydown', function (e) {
+      if (modal.hidden) return;
+      if (e.key === 'Escape') close();
+      else if (e.key === 'ArrowLeft') open(cur - 1);
+      else if (e.key === 'ArrowRight') open(cur + 1);
+    });
 
     if (window.MDI18n) window.MDI18n.scan(sec);
   }
