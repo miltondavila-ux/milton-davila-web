@@ -136,7 +136,8 @@
       '<h2 id="pj-t">Proyectos <em>ejecutados.</em></h2>' +
       '<p>Una muestra de lo que ya construimos y pusimos a funcionar. Elige uno para ver el resumen.</p></div>' +
       '<div class="grid3 pj-grid">' + PROYECTOS.map(card).join('') + '</div></div>';
-    host.appendChild(sec);
+    var anchor = document.getElementById('proceso');   // home: va después de «Del problema a la solución»
+    if (anchor && anchor.parentNode) anchor.parentNode.insertBefore(sec, anchor.nextSibling); else host.appendChild(sec);
 
     var modal = document.createElement('div');
     modal.className = 'pj-modal'; modal.setAttribute('role', 'dialog'); modal.setAttribute('aria-modal', 'true'); modal.setAttribute('aria-labelledby', 'pj-mt'); modal.hidden = true;
