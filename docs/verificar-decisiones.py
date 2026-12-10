@@ -37,6 +37,7 @@ for t in [
     "Google y la IA te dan clientes.",
     "¿Basta con publicar en redes sociales para conseguir clientes?",
     "01 · Por aquí empezamos",
+    "Aprende a usar la IA conmigo.",
     "Cuando alguien necesita lo que vendes, no lo busca en Instagram: se lo pregunta a Google o a ChatGPT. ¿Te va a nombrar a ti?",
     "Agenda 10 minutos sin costo",
     "Habla conmigo y descubre tu siguiente paso.",
@@ -164,7 +165,7 @@ for b in re.findall(r'<script type="application/ld\+json">(.*?)</script>', src, 
             stack.extend(o.values())
         elif isinstance(o, list):
             stack.extend(o)
-check(vis == schema and len(vis) == 14, f"FAQ visible ({len(vis)}) distinta del schema ({len(schema)})")
+check(vis == schema and len(vis) == 15, f"FAQ visible ({len(vis)}) distinta del schema ({len(schema)})")
 
 # Contacto: cada botón con mensaje debe tener el mismo texto en el enlace de WhatsApp
 from urllib.parse import unquote
