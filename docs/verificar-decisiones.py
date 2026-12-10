@@ -26,17 +26,17 @@ body = text(src[src.index("<body"):])
 
 # Textos aprobados
 for t in [
-    "Tecnología a la medida de tu empresa",
-    "IA a mi medida",
-    "Tu negocio necesita una solución tecnológica que funcione.",
-    "Si tus clientes no te encuentran, si no apareces en las respuestas de la inteligencia artificial, si no les contestas a tiempo o si tu equipo pierde horas en tareas manuales, yo lo resuelvo.",
+    "Tecnología e IA · Miami · En español",
+    "IA a tu medida",
+    "Tu equipo de tecnología e IA, en español.",
+    "Soy Milton Dávila. Desde Miami ayudo a negocios y profesionales hispanos con lo que necesiten de tecnología: tu página web, aparecer en Google y en ChatGPT, atender a tus clientes a tiempo y automatizar el trabajo con inteligencia artificial.",
     "Empezamos con una conversación de 10 minutos, sin costo.",
     "¿Qué necesitas resolver?",
-    "¿Qué está frenando tu negocio?",
-    "No tienes que saber de tecnología. Solo elige el problema que más se parezca al tuyo.",
+    "Lo que necesites de tecnología, lo resuelvo.",
+    "Desde una página web hasta un sistema con inteligencia artificial hecho a tu medida.",
     "Hoy mismo alguien está buscando lo que tú vendes.",
     "¿Te va a encontrar a ti?",
-    "Quiero que me encuentren",
+    "Agenda 10 minutos sin costo",
     "Habla conmigo y descubre tu siguiente paso.",
     "No importa si aún no sabes qué necesitas. Me cuentas cómo está tu negocio y lo vemos juntos.",
     "4 plataformas",
@@ -45,11 +45,15 @@ for t in [
     "¿Cuánto cuesta trabajar con Milton?",
     "Desplegamos y acompañamos",
     "alrededor de lo que tu negocio necesita.",
-    "Usar IA y construir algo propio para mi empresa.",
+    "Herramientas, integraciones y sistemas con inteligencia artificial hechos para tu operación.",
     "Lo instalo dentro de tu operación, lo medimos y lo mejoramos contigo.",
-    "Sí. Me conecto a tu CRM, correo, teléfono, calendarios y bases de datos, y construyo lo que falte para que tu equipo deje de copiar datos a mano.",
+    "Sí. Milton se conecta a tu CRM, correo, teléfono, calendarios y bases de datos, y construye lo que falte para que tu equipo deje de copiar datos a mano.",
+    "+3.000",
+    "clientes: negocios y profesionales",
+    "¿Hay un consultor de inteligencia artificial que hable español?",
 ]:
     check(t in body, f"Falta el texto aprobado: {t[:70]}")
+check("agentes, profesionales y clientes" not in body, "Volvió «+3.000 agentes»: son clientes (decisión de Milton 2026-12-10)")
 
 # Imágenes aprobadas
 for img in ["ia/hero-sonrisa-qr", "ia/reunion-qr", "playa/camisa-blanca-manos-cintura"]:
@@ -68,7 +72,7 @@ check('data-agenda' in src and 'assets/agenda-modal.js' in src, 'Falta la ventan
 check(os.path.exists(os.path.join(ROOT, 'assets/agenda-modal.js')), 'Falta assets/agenda-modal.js')
 check('tidycal.com/miltondavila/20-minutos-con-milton' in src, 'Falta el enlace de agenda de 20 minutos')
 check('tidycal.com/miltondavila/consulta-1-hora-con-milton' in src, 'Falta el enlace de agenda de 60 minutos')
-check('<title>Milton Dávila | Sistemas, IA y automatización para empresas</title>' in src, 'Título SEO distinto al aprobado')
+check('<title>Milton Dávila | Tecnología e IA para negocios, en español · Miami</title>' in src, 'Título SEO distinto al aprobado')
 check('Tu negocio necesita una solución tecnológica que funcione' in src[:src.index('</head>')], 'El alt de la imagen OG no coincide con el titular')
 check(os.path.exists(os.path.join(ROOT, 'assets/og/og-home.jpg')), 'Falta la imagen OG')
 # Posicionamiento de implementación, URL sin www y correo enmascarado
@@ -158,7 +162,7 @@ for b in re.findall(r'<script type="application/ld\+json">(.*?)</script>', src, 
             stack.extend(o.values())
         elif isinstance(o, list):
             stack.extend(o)
-check(vis == schema and len(vis) == 10, f"FAQ visible ({len(vis)}) distinta del schema ({len(schema)})")
+check(vis == schema and len(vis) == 13, f"FAQ visible ({len(vis)}) distinta del schema ({len(schema)})")
 
 # Contacto: cada botón con mensaje debe tener el mismo texto en el enlace de WhatsApp
 from urllib.parse import unquote
