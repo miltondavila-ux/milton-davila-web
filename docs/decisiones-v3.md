@@ -158,3 +158,12 @@ Cambios aprobados:
 - **Schema:** jobTitle «Consultor de tecnología e inteligencia artificial»; descripciones de Person y ProfessionalService con «en español», «hispanos», páginas web y Miami-Dade. **llms.txt** con el mismo resumen.
 - Inglés: H1 «Your technology and AI team, for Hispanic businesses.»
 Pendiente sugerido (fuera del sitio): que LinkedIn, Instagram, YouTube y la ficha de Google usen la misma frase; regenerar la imagen OG con el titular nuevo.
+
+## Posicionamiento: especialista en IA que empieza por «que te encuentren» (2026-12-10, aprobado por Milton: «Publícalo»)
+Milton: el mensaje anterior lo hacía ver como «todero». Decisión: identidad = IA aplicada (A); primera recomendación = que te encuentren en Google y la IA (B), con educación sobre redes sociales.
+- Título: «Milton Dávila | Consultor de IA para negocios, en español · Miami». Descripción: «Inteligencia artificial para negocios hispanos: que te encuentren en Google y ChatGPT, atender a tus clientes y automatizar el trabajo. Miami, en español.»
+- Portada: «Consultor de IA · Miami · En español» / H1 «Llevo la inteligencia artificial a tu negocio.» / «Implementación de IA para negocios hispanos, desde Miami y en español. Lo primero es lo que más dinero te deja: que tus clientes te encuentren.»
+- Sección (id necesidades): «IA aplicada a tu negocio» / «Tres resultados con inteligencia artificial.» / tarjetas «01 · Por aquí empezamos — Que te encuentren», «Que tus clientes sean atendidos», «Que el trabajo se haga solo».
+- Pausa: «Las redes te dan likes. Google y la IA te dan clientes.» + «Cuando alguien necesita lo que vendes, no lo busca en Instagram: se lo pregunta a Google o a ChatGPT. ¿Te va a nombrar a ti?»
+- FAQ 14 (nueva: «¿Basta con publicar en redes sociales para conseguir clientes?»). jobTitle «Consultor de inteligencia artificial para negocios». llms.txt alineado.
+- Reemplaza el enfoque «Tu equipo de tecnología e IA, en español» / «Lo que necesites de tecnología, lo resuelvo» de esta misma mañana.

@@ -26,16 +26,18 @@ body = text(src[src.index("<body"):])
 
 # Textos aprobados
 for t in [
-    "Tecnología e IA · Miami · En español",
-    "IA a tu medida",
-    "Tu equipo de tecnología e IA, en español.",
-    "Soy Milton Dávila. Desde Miami ayudo a negocios y profesionales hispanos con lo que necesiten de tecnología: tu página web, aparecer en Google y en ChatGPT, atender a tus clientes a tiempo y automatizar el trabajo con inteligencia artificial.",
+    "Consultor de IA · Miami · En español",
+    "Que el trabajo se haga solo",
+    "Llevo la inteligencia artificial a tu negocio.",
+    "Implementación de IA para negocios hispanos, desde Miami y en español. Lo primero es lo que más dinero te deja: que tus clientes te encuentren.",
     "Empezamos con una conversación de 10 minutos, sin costo.",
     "¿Qué necesitas resolver?",
-    "Lo que necesites de tecnología, lo resuelvo.",
-    "Desde una página web hasta un sistema con inteligencia artificial hecho a tu medida.",
-    "Hoy mismo alguien está buscando lo que tú vendes.",
-    "¿Te va a encontrar a ti?",
+    "Tres resultados con inteligencia artificial.",
+    "Las redes te dan likes.",
+    "Google y la IA te dan clientes.",
+    "¿Basta con publicar en redes sociales para conseguir clientes?",
+    "01 · Por aquí empezamos",
+    "Cuando alguien necesita lo que vendes, no lo busca en Instagram: se lo pregunta a Google o a ChatGPT. ¿Te va a nombrar a ti?",
     "Agenda 10 minutos sin costo",
     "Habla conmigo y descubre tu siguiente paso.",
     "No importa si aún no sabes qué necesitas. Me cuentas cómo está tu negocio y lo vemos juntos.",
@@ -45,7 +47,7 @@ for t in [
     "¿Cuánto cuesta trabajar con Milton?",
     "Desplegamos y acompañamos",
     "alrededor de lo que tu negocio necesita.",
-    "Herramientas, integraciones y sistemas con inteligencia artificial hechos para tu operación.",
+    "Automatizaciones e integraciones que le quitan a tu equipo las tareas repetidas.",
     "Lo instalo dentro de tu operación, lo medimos y lo mejoramos contigo.",
     "Sí. Milton se conecta a tu CRM, correo, teléfono, calendarios y bases de datos, y construye lo que falte para que tu equipo deje de copiar datos a mano.",
     "+3.000",
@@ -72,7 +74,7 @@ check('data-agenda' in src and 'assets/agenda-modal.js' in src, 'Falta la ventan
 check(os.path.exists(os.path.join(ROOT, 'assets/agenda-modal.js')), 'Falta assets/agenda-modal.js')
 check('tidycal.com/miltondavila/20-minutos-con-milton' in src, 'Falta el enlace de agenda de 20 minutos')
 check('tidycal.com/miltondavila/consulta-1-hora-con-milton' in src, 'Falta el enlace de agenda de 60 minutos')
-check('<title>Milton Dávila | Tecnología e IA para negocios, en español · Miami</title>' in src, 'Título SEO distinto al aprobado')
+check('<title>Milton Dávila | Consultor de IA para negocios, en español · Miami</title>' in src, 'Título SEO distinto al aprobado')
 check('Tu negocio necesita una solución tecnológica que funcione' in src[:src.index('</head>')], 'El alt de la imagen OG no coincide con el titular')
 check(os.path.exists(os.path.join(ROOT, 'assets/og/og-home.jpg')), 'Falta la imagen OG')
 # Posicionamiento de implementación, URL sin www y correo enmascarado
@@ -162,7 +164,7 @@ for b in re.findall(r'<script type="application/ld\+json">(.*?)</script>', src, 
             stack.extend(o.values())
         elif isinstance(o, list):
             stack.extend(o)
-check(vis == schema and len(vis) == 13, f"FAQ visible ({len(vis)}) distinta del schema ({len(schema)})")
+check(vis == schema and len(vis) == 14, f"FAQ visible ({len(vis)}) distinta del schema ({len(schema)})")
 
 # Contacto: cada botón con mensaje debe tener el mismo texto en el enlace de WhatsApp
 from urllib.parse import unquote

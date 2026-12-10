@@ -185,6 +185,7 @@ h1{font-weight:700;letter-spacing:-.035em}
 .rest .sh>div{max-width:520px}
 .rest h2{color:#fff;font-weight:700;letter-spacing:-.03em;margin-bottom:26px}
 .rest h2 em{color:#69c8f0}
+.rest .rest-p{color:rgba(255,255,255,.88);font-size:1.12rem;line-height:1.55;margin:-8px 0 28px;max-width:46ch}
 .rest .kick{color:#69c8f0}
 .rest .kick:before{box-shadow:34px 0 0 #69c8f0}
 @media(max-width:900px){.rest{align-items:flex-end;min-height:540px;padding-bottom:34px}.rest::after{background:linear-gradient(0deg,rgba(7,26,73,.94) 0%,rgba(7,26,73,.7) 55%,rgba(7,26,73,.1))}.rest h2{font-size:1.8rem}}
