@@ -86,7 +86,7 @@
       resultados: ['Más oportunidades de aparecer en Google y Bing', 'Presencia en las búsquedas con inteligencia artificial', 'Confianza del cliente antes del primer contacto']
     },
     {
-      id: 'seo-total-redes', enlace: '/hub/', enlaceTexto: 'Conocer el HUB', enlaceCard: 'Conocer el HUB', imagen: '/assets/proyectos/seo-total-redes.svg', alt: 'Portada de SEO Total Redes', titulo: 'SEO Total Redes', categoria: 'Aplicación del HUB · Redes sociales',
+      id: 'seo-total-redes', enlace: '/hub/', enlaceTexto: 'Conocer el HUB', enlaceCard: 'Conocer el HUB', imagen: '/assets/proyectos/seo-total-redes.webp', alt: 'Portada de SEO Total Redes', titulo: 'SEO Total Redes', categoria: 'Aplicación del HUB · Redes sociales',
       resumen: 'Automatiza tus redes sociales con el contenido que ya genera interés en buscadores.',
       detalle: [
         'Aprovecha el contenido que ya funciona en Google y Bing para publicarlo en tus redes y blogs, y mantener activa y coherente tu presencia digital.',
@@ -95,7 +95,7 @@
       resultados: ['Redes activas sin trabajo manual repetido', 'Un mismo contenido, aprovechado en varios canales', 'Presencia digital más sólida']
     },
     {
-      id: 'blog-ai', imagen: '/assets/proyectos/blog-ai.svg', alt: 'Portada de Blog AI', titulo: 'Blog AI', categoria: 'Aplicación del HUB · Blog',
+      id: 'blog-ai', imagen: '/assets/proyectos/blog-ai.webp', alt: 'Portada de Blog AI', titulo: 'Blog AI', categoria: 'Aplicación del HUB · Blog',
       resumen: 'El motor del blog de miltondavila.com: artículos ordenados por categorías, listos para Google y para la IA.',
       detalle: [
         'Blog AI es la aplicación que da vida al blog de este sitio. Publica artículos con categorías, buscador y página propia para cada tema, escritos para responder lo que los clientes preguntan.',
