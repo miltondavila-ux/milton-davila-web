@@ -77,7 +77,7 @@
       enlace: '/hub/'
     },
     {
-      id: 'seo-total-articulos', enlace: '/hub/', enlaceTexto: 'Conocer el HUB', enlaceCard: 'Conocer el HUB', imagen: '/assets/proyectos/seo-total-articulos.svg', alt: 'Portada de SEO Total Artículos', titulo: 'SEO Total Artículos', categoria: 'Aplicación del HUB · Contenido',
+      id: 'seo-total-articulos', enlace: '/hub/', enlaceTexto: 'Conocer el HUB', enlaceCard: 'Conocer el HUB', imagen: '/assets/proyectos/seo-total-articulos.webp', alt: 'Portada de SEO Total Artículos', titulo: 'SEO Total Artículos', categoria: 'Aplicación del HUB · Contenido',
       resumen: 'Crea artículos pensados para que tu negocio aparezca en Google, Bing y las respuestas de la inteligencia artificial.',
       detalle: [
         'Es el sistema que produce los artículos de una empresa con un objetivo claro: que tus posibles clientes te encuentren y confíen en ti antes de contratarte.',
