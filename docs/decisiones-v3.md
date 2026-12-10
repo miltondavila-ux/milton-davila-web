@@ -144,3 +144,17 @@ Confirmado por Milton (2026-12-06): las cifras «+3.000» y «20+ años» están
 
 - 2026-12-10: SEO Total Artículos usa la imagen oficial que mandó Milton (`assets/proyectos/seo-total-articulos.webp`, 1200×676) en lugar de la portada SVG diseñada.
 - 2026-12-10: SEO Total Redes y Blog AI también usan las imágenes oficiales de Milton (`seo-total-redes.webp`, `blog-ai.webp`); ya no queda ninguna portada SVG.
+
+## Mensaje del home para personas e IA (2026-12-10, Milton: «resuélvelo, te doy libertad»)
+Diagnóstico: el titular no decía qué es ni para quién; se ofrecían 10 cosas sin un eje; no aparecía «español» y «Miami» solo 1 vez; «+3.000 agentes» confundía; ~18 botones con verbos distintos; FAQ mezclaba voces.
+Cambios aprobados:
+- **Título:** «Milton Dávila | Tecnología e IA para negocios, en español · Miami». **Descripción:** «Páginas web, posicionamiento en Google y ChatGPT, automatización y agentes de IA para negocios hispanos. Milton Dávila, Miami. En español; 10 minutos sin costo.» (también OG, Twitter y WebPage).
+- **Portada:** etiqueta «Tecnología e IA · Miami · En español»; H1 «Tu equipo de tecnología e IA, **en español.**»; párrafo «Soy Milton Dávila. Desde Miami ayudo a negocios y profesionales hispanos con lo que necesiten de tecnología: tu página web, aparecer en Google y en ChatGPT, atender a tus clientes a tiempo y automatizar el trabajo con inteligencia artificial.» Se mantiene «Empezamos con una conversación de 10 minutos, sin costo.» (La imagen OG todavía lleva el titular anterior; su alt la describe tal cual.)
+- **Lo que hago** (antes «¿Qué está frenando tu negocio?»): «Lo que necesites de tecnología, lo resuelvo.» + 3 tarjetas: Que te encuentren · Atender y automatizar · IA a tu medida (textos en el HTML).
+- **Acción principal única:** «Agenda 10 minutos sin costo» (TidyCal 10 min, ventana flotante) en portada, tarjetas, pausa y los 6 rubros. Se mantienen: barra «Preparar mi mensaje», «Hablemos» del menú/flotante, «Agendar» de las sesiones, botones de proyectos e «Invitar a Milton a un evento».
+- **Cifras:** «+3.000 clientes: negocios y profesionales» (Milton: «son clientes»).
+- **HUB:** «Las aplicaciones que construí para mis clientes, en un solo lugar y en español. Te conectas con tu cuenta y las usas sin saber de tecnología.»
+- **FAQ:** 13 preguntas, todas en tercera persona (citable por IA). Nuevas: «¿Quién puede ayudarme a aparecer en ChatGPT y en Google en Miami?» (enlaza el Programa de Posicionamiento, sin precio), «¿Hay un consultor de inteligencia artificial que hable español?», «¿Milton Dávila hace páginas web?». Schema FAQPage regenerado desde el HTML.
+- **Schema:** jobTitle «Consultor de tecnología e inteligencia artificial»; descripciones de Person y ProfessionalService con «en español», «hispanos», páginas web y Miami-Dade. **llms.txt** con el mismo resumen.
+- Inglés: H1 «Your technology and AI team, for Hispanic businesses.»
+Pendiente sugerido (fuera del sitio): que LinkedIn, Instagram, YouTube y la ficha de Google usen la misma frase; regenerar la imagen OG con el titular nuevo.
