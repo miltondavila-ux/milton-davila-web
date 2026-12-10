@@ -143,3 +143,4 @@ Confirmado por Milton (2026-12-06): las cifras «+3.000» y «20+ años» están
 - En /hub, «El HUB» lleva `aria-current="page"`.
 
 - 2026-12-10: SEO Total Artículos usa la imagen oficial que mandó Milton (`assets/proyectos/seo-total-articulos.webp`, 1200×676) en lugar de la portada SVG diseñada.
+- 2026-12-10: SEO Total Redes y Blog AI también usan las imágenes oficiales de Milton (`seo-total-redes.webp`, `blog-ai.webp`); ya no queda ninguna portada SVG.
