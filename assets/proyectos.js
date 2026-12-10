@@ -48,7 +48,7 @@
       enlace: 'https://wheeldeco-plus.com/'
     },
     {
-      id: 'propiedades-usa', imagen: '/assets/proyectos/propiedades-usa.webp', alt: 'Captura de la portada del sitio de Dilcia Pankonin', titulo: 'Dilcia Pankonin', categoria: 'Bienes raíces · Florida y Honduras',
+      id: 'propiedades-usa', enlace: 'https://propiedades-usa.com/', imagen: '/assets/proyectos/propiedades-usa.webp', alt: 'Captura de la portada del sitio de Dilcia Pankonin', titulo: 'Dilcia Pankonin', categoria: 'Bienes raíces · Florida y Honduras',
       resumen: 'Un sitio corporativo que conecta a quienes compran, venden o invierten en Estados Unidos con quienes quieren volver a su país.',
       detalle: [
         'Dilcia es agente en Florida desde 2007 y trabaja con RE/MAX Concierge Realty. Su sitio no es un listado de propiedades: pregunta «¿en qué podemos ayudarte?» y lleva a cada persona por su camino: vender en Estados Unidos, regresar a su país, comprar o invertir.',
