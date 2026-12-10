@@ -141,3 +141,5 @@ Confirmado por Milton (2026-12-06): las cifras «+3.000» y «20+ años» están
 - Orden nuevo en las 5 páginas (y en el menú del celular, que se arma desde el mismo `<nav>`): **Soluciones · El HUB (/hub) · Clases · Sesiones · Blog · Quién está detrás** + botón Hablemos.
 - Criterio: primero lo que ofrece (soluciones, HUB), luego cómo trabajar con Milton (clases, sesiones), al final contenido y confianza (blog, quién está detrás).
 - En /hub, «El HUB» lleva `aria-current="page"`.
+
+- 2026-12-10: SEO Total Artículos usa la imagen oficial que mandó Milton (`assets/proyectos/seo-total-articulos.webp`, 1200×676) en lugar de la portada SVG diseñada.
