@@ -24,13 +24,25 @@
   </url>
   <url>
     <loc>https://miltondavila.com/hub/</loc>
-    <lastmod>2026-12-07</lastmod>
+    <lastmod>2026-12-11</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
     <xhtml:link rel="alternate" hreflang="es" href="https://miltondavila.com/hub/"/>
     <image:image>
       <image:loc>https://miltondavila.com/assets/og/og-hub.jpg</image:loc>
       <image:title>Panel «Mis aplicaciones» de El HUB de Milton Dávila</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://miltondavila.com/assets/proyectos/seo-total-articulos.webp</image:loc>
+      <image:title>SEO Total Artículos: artículos optimizados para Google, Bing y la IA</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://miltondavila.com/assets/proyectos/seo-total-redes.webp</image:loc>
+      <image:title>SEO Total Redes: contenido publicado en tus redes sociales de forma automática</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://miltondavila.com/assets/proyectos/blog-ai.webp</image:loc>
+      <image:title>Blog AI: crea, publica y posiciona artículos con inteligencia artificial</image:title>
     </image:image>
   </url>
   <url>
