@@ -1,0 +1,42 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Milton Davila//Clases en Zoom//ES
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Clases en Zoom con Milton Dávila
+BEGIN:VTIMEZONE
+TZID:America/New_York
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0400
+TZNAME:EDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0400
+TZOFFSETTO:-0500
+TZNAME:EST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:clases-zoom-lunes-miercoles@miltondavila.com
+DTSTAMP:20261215T120000Z
+DTSTART;TZID=America/New_York:20261216T093000
+DTEND;TZID=America/New_York:20261216T103000
+RRULE:FREQ=WEEKLY;BYDAY=MO,WE
+SUMMARY:Clase en Zoom: marketing digital e IA con Milton Dávila
+DESCRIPTION:Una hora de preguntas y respuestas sobre marketing digital e inteligencia artificial para negocios\, a todo nivel. Todos los lunes y miércoles\, 9:30 a 10:30 AM hora de Miami.\n\nEntra con este enlace: https://us02web.zoom.us/j/84042991806\nID de la reunión: 840 4299 1806\n\nMás información: https://miltondavila.com/clases-zoom/
+LOCATION:https://us02web.zoom.us/j/84042991806
+URL:https://miltondavila.com/clases-zoom/
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:La clase de Zoom empieza en 15 minutos
+TRIGGER:-PT15M
+END:VALARM
+END:VEVENT
+END:VCALENDAR

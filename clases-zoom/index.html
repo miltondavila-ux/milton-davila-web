@@ -204,13 +204,24 @@
 .zm-tz{list-style:none;padding:0;margin:-8px 0 26px;max-width:360px}.zm-tz li{flex-wrap:wrap;display:flex;justify-content:space-between;gap:16px;padding:8px 0;border-bottom:1px solid var(--line);color:var(--mute)}.zm-tz b{color:var(--navy)}
 .zm-tzt{color:var(--mute);font-size:.9rem;margin:-8px 0 12px}.zm-tz small{flex-basis:100%;text-align:right;color:#b35c00;font-size:.82rem}.zm-tz small[hidden]{display:none}
 .zm-id{color:var(--mute);font-size:.92rem;margin-top:16px}
+.zm-acts{display:flex;flex-wrap:wrap;gap:12px;align-items:flex-start}
+.zm-cal{position:relative}
+.zm-cal summary{list-style:none;cursor:pointer}.zm-cal summary::-webkit-details-marker{display:none}
+.btn.alt{background:#fff;color:var(--blue);border:2px solid var(--blue);box-shadow:none;padding:12px 22px}
+.btn.alt:hover{background:var(--soft)}
+.zm-cal-menu{position:absolute;top:calc(100% + 8px);left:0;z-index:30;width:340px;max-width:calc(100vw - 40px);background:#fff;border:1px solid var(--line);border-radius:16px;box-shadow:0 18px 40px -18px rgba(7,26,73,.45);padding:8px;text-align:left}
+.zm-cal-menu a{display:block;padding:12px 14px;border-radius:10px;color:var(--navy);font-weight:700;text-decoration:none}
+.zm-cal-menu a:hover,.zm-cal-menu a:focus-visible{background:var(--soft)}
+.zm-cal-menu small{display:block;color:var(--mute);font-weight:400;font-size:.8rem;margin-top:2px}
+.zm-cal-menu p{margin:6px 14px 8px;color:var(--mute);font-size:.8rem}
+.zm-final .zm-acts{justify-content:center}
 .zm-qr{background:var(--soft);border:1px solid var(--line);border-radius:24px;padding:30px;text-align:center;max-width:360px;justify-self:end}
 .zm-qr h2{font-size:1.15rem;font-weight:700;letter-spacing:0;margin-bottom:16px}
 .zm-qr img{display:block;width:100%;max-width:260px;height:auto;margin:0 auto 14px;border-radius:14px}
 .zm-qr p{color:var(--mute);font-size:.92rem}
 .zm .grid3{grid-template-columns:repeat(3,1fr)}
 .zm-final{text-align:center}.zm-final .head{margin-left:auto;margin-right:auto}
-@media(max-width:900px){.zm-hero .sh,.zm .grid3{grid-template-columns:1fr;gap:22px}.zm-hero .btn,.zm-final .btn{width:100%;justify-content:center}.zm-qr{display:none}}
+@media(max-width:900px){.zm-hero .sh,.zm .grid3{grid-template-columns:1fr;gap:22px}.zm-hero .btn,.zm-final .btn{width:100%;justify-content:center}.zm-qr{display:none}.zm-acts,.zm-cal{width:100%}.zm-cal-menu{position:static;width:auto;max-width:none;margin-top:8px}}
 @media(hover:none) and (pointer:coarse){.zm-qr{display:none}.zm-hero .sh{grid-template-columns:1fr}}
 </style>
 <!-- Google tag (gtag.js) -->
@@ -241,7 +252,20 @@
       <li><b>México (CDMX)</b><span data-tz="America/Mexico_City">según la fecha</span><small hidden></small></li>
       <li><b>Dubái</b><span data-tz="Asia/Dubai">según la fecha</span><small hidden></small></li>
     </ul>
-    <a class="btn" href="https://us02web.zoom.us/j/84042991806" target="_blank" rel="noopener noreferrer">Entrar a la clase <span>→</span></a>
+    <div class="zm-acts">
+      <a class="btn" href="https://us02web.zoom.us/j/84042991806" target="_blank" rel="noopener noreferrer">Entrar a la clase <span>→</span></a>
+      <details class="zm-cal">
+        <summary class="btn alt">Agregar a mi calendario <span aria-hidden="true">▾</span></summary>
+        <div class="zm-cal-menu">
+          <a data-cal="google" href="https://calendar.google.com/calendar/render?action=TEMPLATE&amp;text=Clase%20en%20Zoom%3A%20marketing%20digital%20e%20IA%20con%20Milton%20D%C3%A1vila&amp;dates=20261216T093000%2F20261216T103000&amp;ctz=America%2FNew_York&amp;recur=RRULE%3AFREQ%3DWEEKLY%3BBYDAY%3DMO%2CWE&amp;location=https%3A%2F%2Fus02web.zoom.us%2Fj%2F84042991806&amp;details=Entra%20con%20este%20enlace%3A%20https%3A%2F%2Fus02web.zoom.us%2Fj%2F84042991806%20%C2%B7%20ID%3A%20840%204299%201806" target="_blank" rel="noopener noreferrer">Google Calendar <small>se repite cada semana</small></a>
+          <a data-cal="ics" href="/assets/clases-zoom.ics" download="clases-zoom-milton-davila.ics">Apple, Outlook de escritorio y otros (.ics) <small>se repite cada semana</small></a>
+          <a data-cal="outlook" href="https://outlook.live.com/calendar/0/deeplink/compose?path=%2Fcalendar%2Faction%2Fcompose&amp;rru=addevent&amp;subject=Clase%20en%20Zoom%3A%20marketing%20digital%20e%20IA%20con%20Milton%20D%C3%A1vila&amp;startdt=2026-12-16T14%3A30%3A00%2B00%3A00&amp;enddt=2026-12-16T15%3A30%3A00%2B00%3A00&amp;location=https%3A%2F%2Fus02web.zoom.us%2Fj%2F84042991806&amp;body=Entra%20con%20este%20enlace%3A%20https%3A%2F%2Fus02web.zoom.us%2Fj%2F84042991806" target="_blank" rel="noopener noreferrer">Outlook.com <small>próxima clase</small></a>
+          <a data-cal="office" href="https://outlook.office.com/calendar/0/deeplink/compose?path=%2Fcalendar%2Faction%2Fcompose&amp;rru=addevent&amp;subject=Clase%20en%20Zoom%3A%20marketing%20digital%20e%20IA%20con%20Milton%20D%C3%A1vila&amp;startdt=2026-12-16T14%3A30%3A00%2B00%3A00&amp;enddt=2026-12-16T15%3A30%3A00%2B00%3A00&amp;location=https%3A%2F%2Fus02web.zoom.us%2Fj%2F84042991806&amp;body=Entra%20con%20este%20enlace%3A%20https%3A%2F%2Fus02web.zoom.us%2Fj%2F84042991806" target="_blank" rel="noopener noreferrer">Microsoft 365 (trabajo o escuela) <small>próxima clase</small></a>
+          <a data-cal="yahoo" href="https://calendar.yahoo.com/?v=60&amp;title=Clase%20en%20Zoom%3A%20marketing%20digital%20e%20IA%20con%20Milton%20D%C3%A1vila&amp;st=20261216T143000Z&amp;dur=0100&amp;in_loc=https%3A%2F%2Fus02web.zoom.us%2Fj%2F84042991806&amp;desc=Entra%20con%20este%20enlace%3A%20https%3A%2F%2Fus02web.zoom.us%2Fj%2F84042991806" target="_blank" rel="noopener noreferrer">Yahoo Calendar <small>próxima clase</small></a>
+          <p>Con «próxima clase», marca el evento como repetido cada semana en tu calendario.</p>
+        </div>
+      </details>
+    </div>
     <p class="zm-id">ID de la reunión: 840 4299 1806</p>
   </div>
   <aside class="zm-qr" aria-label="Conéctate desde el celular">
@@ -310,6 +334,41 @@
   }
   pintar();
   setInterval(pintar,60000);
+})();
+// Botón «Agregar a mi calendario»: los enlaces apuntan a la próxima clase que aún no empieza
+(function(){
+  var f=new Intl.DateTimeFormat('en-US',{timeZone:'America/New_York',weekday:'short',hour:'2-digit',minute:'2-digit',hourCycle:'h23'});
+  var ZOOM='https://us02web.zoom.us/j/84042991806', TITULO='Clase en Zoom: marketing digital e IA con Milton Dávila';
+  var DETALLE='Entra con este enlace: '+ZOOM+' · ID: 840 4299 1806';
+  var e=encodeURIComponent;
+  function proxima(now){
+    for(var t=Math.ceil(now/9e5)*9e5;t<now+15*864e5;t+=9e5){
+      var o={};f.formatToParts(t).forEach(function(p){o[p.type]=p.value});
+      if((o.weekday==='Mon'||o.weekday==='Wed')&&+o.hour*60+ +o.minute===570)return t;
+    }
+  }
+  function miami(t){   // 20261216T093000, hora de Miami
+    var o={};new Intl.DateTimeFormat('en-US',{timeZone:'America/New_York',year:'numeric',month:'2-digit',day:'2-digit',hour:'2-digit',minute:'2-digit',second:'2-digit',hourCycle:'h23'}).formatToParts(t).forEach(function(p){o[p.type]=p.value});
+    return o.year+o.month+o.day+'T'+o.hour+o.minute+o.second;
+  }
+  function utc(t){return new Date(t).toISOString().replace(/\.\d{3}Z$/,'+00:00')}
+  function hrefs(){
+    var ini=proxima(Date.now()), fin=ini+36e5;
+    if(!ini)return;
+    var u={
+      google:'https://calendar.google.com/calendar/render?action=TEMPLATE&text='+e(TITULO)+'&dates='+miami(ini)+'%2F'+miami(fin)+'&ctz=America%2FNew_York&recur='+e('RRULE:FREQ=WEEKLY;BYDAY=MO,WE')+'&location='+e(ZOOM)+'&details='+e(DETALLE),
+      outlook:'https://outlook.live.com/calendar/0/deeplink/compose?path=%2Fcalendar%2Faction%2Fcompose&rru=addevent&subject='+e(TITULO)+'&startdt='+e(utc(ini))+'&enddt='+e(utc(fin))+'&location='+e(ZOOM)+'&body='+e(DETALLE),
+      yahoo:'https://calendar.yahoo.com/?v=60&title='+e(TITULO)+'&st='+new Date(ini).toISOString().replace(/[-:]|\.\d{3}/g,'')+'&dur=0100&in_loc='+e(ZOOM)+'&desc='+e(DETALLE)
+    };
+    u.office=u.outlook.replace('outlook.live.com','outlook.office.com');
+    Object.keys(u).forEach(function(k){document.querySelectorAll('[data-cal="'+k+'"]').forEach(function(a){a.href=u[k]})});
+  }
+  hrefs();
+  // El menú se cierra al elegir una opción, al tocar fuera o con Escape
+  var menus=document.querySelectorAll('.zm-cal');
+  menus.forEach(function(d){d.addEventListener('click',function(ev){if(ev.target.closest('.zm-cal-menu a'))setTimeout(function(){d.open=false},150)})});
+  document.addEventListener('click',function(ev){menus.forEach(function(d){if(d.open&&!d.contains(ev.target))d.open=false})});
+  document.addEventListener('keydown',function(ev){if(ev.key==='Escape')menus.forEach(function(d){d.open=false})});
 })();
 </script>
 <script src="/assets/qrcode.min.js"></script>
