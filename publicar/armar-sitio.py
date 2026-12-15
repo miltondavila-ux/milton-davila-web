@@ -125,7 +125,7 @@ fuentes = [D + "/instagram/plantilla.html", D + "/index.html", D + "/about.html"
            D + "/assets/contact-widget.min.js", "assets/agenda-modal.js", "assets/menu-v3.js", "assets/i18n.js", "assets/proyectos.js"]
 for p in fuentes:
     t = open(p, encoding="utf-8").read()
-    refs |= set(re.findall(r"assets/[A-Za-z0-9_\-./]+\.(?:webp|png|jpg|jpeg|svg|ico|woff2|json|js|css|webmanifest)", t))
+    refs |= set(re.findall(r"assets/[A-Za-z0-9_\-./]+\.(?:webp|png|jpg|jpeg|svg|ico|ics|woff2|json|js|css|webmanifest)", t))
 for css in ("assets/milton-v2.css", "assets/milton-v3.css", "assets/contact-widget.css", "assets/ask-section.css"):
     t = open(css, encoding="utf-8").read()
     for u in re.findall(r'url\(["\']?([^)"\']+)', t):
