@@ -175,3 +175,8 @@ Milton: el mensaje anterior lo hacía ver como «todero». Decisión: identidad 
 - El botón va a https://tidycal.com/miltondavila/10-minutos-con-milton-davila
 - Es solo para esa oficina: noindex, fuera del menú, del sitemap y de llms.
 - Milton es el protagonista (su foto y su nombre en el titular); el logo de Realty ONE va como apoyo. Es una página de Milton, no de Realty ONE.
+
+## Los botones vuelven a la caja de comunicación (2026-12-16, Milton: «Sí, restaura y publica»)
+- Los 11 botones de la portada, las 3 tarjetas, la pausa y los 6 rubros abren otra vez la caja (WhatsApp, SMS, llamada o email), con sus textos y mensajes anteriores. Reemplaza la «acción principal única» del 2026-12-10.
+- La agenda queda en las sesiones (10, 20 y 60 minutos).
+- No cambiar el destino de estos botones sin preguntarle a Milton de forma explícita.
