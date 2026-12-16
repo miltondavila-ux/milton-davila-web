@@ -39,7 +39,6 @@ for t in [
     "01 · Por aquí empezamos",
     "Aprende a usar la IA conmigo.",
     "Cuando alguien necesita lo que vendes, no lo busca en Instagram: se lo pregunta a Google o a ChatGPT. ¿Te va a nombrar a ti?",
-    "Agenda 10 minutos sin costo",
     "Habla conmigo y descubre tu siguiente paso.",
     "No importa si aún no sabes qué necesitas. Me cuentas cómo está tu negocio y lo vemos juntos.",
     "4 plataformas",
