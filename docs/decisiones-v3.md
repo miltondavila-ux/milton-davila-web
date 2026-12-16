@@ -174,3 +174,4 @@ Milton: el mensaje anterior lo hacía ver como «todero». Decisión: identidad 
 - La dirección `miltondavila.com/roge-mentoria` está impresa en un código QR: no se cambia ni se borra.
 - El botón va a https://tidycal.com/miltondavila/10-minutos-con-milton-davila
 - Es solo para esa oficina: noindex, fuera del menú, del sitemap y de llms.
+- Milton es el protagonista (su foto y su nombre en el titular); el logo de Realty ONE va como apoyo. Es una página de Milton, no de Realty ONE.
