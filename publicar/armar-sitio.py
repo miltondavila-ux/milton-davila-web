@@ -30,7 +30,7 @@ convertir("about-v3.html", D + "/about.html")
 # Landings en subcarpeta: archivo de origen -> carpeta (rutas absolutas porque viven en una subcarpeta)
 LANDINGS = [("hub.html", "hub"), ("programa-de-posicionamiento.html", "programa-de-posicionamiento"), ("clases-zoom.html", "clases-zoom")]
 # Instagram: aquí solo va la plantilla; publicar/instagram.py crea instagram/index.html con las publicaciones
-PAGINAS = [(origen, f"{c}/index.html") for origen, c in LANDINGS] + [("instagram.html", "instagram/plantilla.html")]
+PAGINAS = [(origen, f"{c}/index.html") for origen, c in LANDINGS] + [("instagram.html", "instagram/plantilla.html"), ("roge-mentoria.html", "roge-mentoria/index.html")]
 for origen_html, salida in PAGINAS:
     os.makedirs(os.path.dirname(f"{D}/{salida}"), exist_ok=True)
     h = open(origen_html, encoding="utf-8").read()
@@ -121,7 +121,7 @@ for f in LEGALES:
 
 # Copiar solo lo que se usa
 refs = set()
-fuentes = [D + "/instagram/plantilla.html", D + "/index.html", D + "/about.html", *[D + "/" + c + "/index.html" for _, c in LANDINGS], D + "/manifest.webmanifest", D + "/assets/site.min.css", *[D + "/" + f for f in LEGALES],
+fuentes = [D + "/instagram/plantilla.html", D + "/roge-mentoria/index.html", D + "/index.html", D + "/about.html", *[D + "/" + c + "/index.html" for _, c in LANDINGS], D + "/manifest.webmanifest", D + "/assets/site.min.css", *[D + "/" + f for f in LEGALES],
            D + "/assets/contact-widget.min.js", "assets/agenda-modal.js", "assets/menu-v3.js", "assets/i18n.js", "assets/proyectos.js"]
 for p in fuentes:
     t = open(p, encoding="utf-8").read()

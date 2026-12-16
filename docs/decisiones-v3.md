@@ -168,3 +168,9 @@ Milton: el mensaje anterior lo hacía ver como «todero». Decisión: identidad 
 - FAQ 14 (nueva: «¿Basta con publicar en redes sociales para conseguir clientes?»). jobTitle «Consultor de inteligencia artificial para negocios». llms.txt alineado.
 - Reemplaza el enfoque «Tu equipo de tecnología e IA, en español» / «Lo que necesites de tecnología, lo resuelvo» de esta misma mañana.
 - 2026-12-10 (Milton: «si crees que sumará hazlo»): la sección del escenario pasa a ser la puerta para quien quiere aprender IA: kicker «Aprende IA», H2 «Aprende a usar la IA conmigo.», texto «Clases en vivo y charlas para crear videos y contenido con inteligencia artificial y usar aplicaciones que te simplifican el trabajo.», botones «Ver las clases en Zoom» (/clases-zoom/) e «Invitar a Milton a un evento». FAQ 15: nueva «¿Milton Dávila enseña a usar la inteligencia artificial?» (enlaza las clases).
+
+## Landing /roge-mentoria/ (2026-12-16, pedido de Milton)
+- Mentoría de 10 minutos en Realty ONE Group Evolution, viernes 10:00 AM a 1:00 PM, 2822 NW 79th Ave, Miami, FL 33122.
+- La dirección `miltondavila.com/roge-mentoria` está impresa en un código QR: no se cambia ni se borra.
+- El botón va a https://tidycal.com/miltondavila/10-minutos-con-milton-davila
+- Es solo para esa oficina: noindex, fuera del menú, del sitemap y de llms.
