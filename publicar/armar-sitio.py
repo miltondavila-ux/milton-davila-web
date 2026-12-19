@@ -8,6 +8,9 @@ import html, json, os, re, shutil, subprocess, sys
 from html.parser import HTMLParser
 
 R = os.getcwd()
+# Los perfiles sociales (persona / negocio) salen de publicar/perfiles.json: si las páginas no coinciden, no se arma el sitio.
+if subprocess.run([sys.executable, "publicar/verificar-perfiles.py"], cwd=R).returncode != 0:
+    sys.exit("Perfiles incoherentes: corrige milton-v3.html y about-v3.html según publicar/perfiles.json")
 D = os.path.abspath(sys.argv[1])
 if os.path.exists(D):
     shutil.rmtree(D)

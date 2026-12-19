@@ -1,0 +1,16 @@
+{
+  "_nota": "Fuente única del reparto de perfiles en los datos estructurados. Persona = #milton; negocio = #negocio. Un perfil va en UNA sola entidad. armar-sitio.py y verificar-seo.py comprueban que milton-v3.html y about-v3.html coincidan con este archivo.",
+  "persona_id": "https://miltondavila.com/#milton",
+  "negocio_id": "https://miltondavila.com/#negocio",
+  "persona": [
+    "https://www.facebook.com/SoyMiltonDavila",
+    "https://www.instagram.com/soymiltondavila",
+    "https://www.linkedin.com/in/miltondavila/",
+    "https://www.pinterest.com/miltondavila/"
+  ],
+  "negocio": [
+    "https://www.youtube.com/10minuteswebsite",
+    "https://www.tumblr.com/consultordenegociosyfranquicias",
+    "https://maps.app.goo.gl/vR8PUeMLySmN9eSt7"
+  ]
+}
